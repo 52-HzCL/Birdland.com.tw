@@ -1,10 +1,10 @@
 {
   "schema": 2,
   "edition": "2026-Q4",
-  "generated": "2026-11-28T01:16:06Z",
+  "generated": "2026-11-29T01:16:08Z",
   "shard_state": {
-    "cursor": 20,
-    "completed_pct": 24,
+    "cursor": 21,
+    "completed_pct": 25,
     "quarter": "2026-Q4"
   },
   "sources": {
@@ -838,22 +838,100 @@
       "src": "comtrade",
       "cells": {
         "820110": {
-          "stale": true
+          "basis": "kg",
+          "uv_change_pct": -20.2,
+          "vol_change_pct": 68.4,
+          "share_tw": 9,
+          "share_tw_prev": 14,
+          "share_cn": 44,
+          "share_cn_prev": 22,
+          "stale": false,
+          "band": {
+            "market": "mid",
+            "tw": "upper",
+            "moved": "flat",
+            "to_next_pct": 2
+          }
         },
         "820130": {
-          "stale": true
+          "basis": "kg",
+          "uv_change_pct": 3.4,
+          "vol_change_pct": 7.2,
+          "share_tw": 3,
+          "share_tw_prev": 2,
+          "share_cn": 31,
+          "share_cn_prev": 38,
+          "stale": false,
+          "band": {
+            "market": "mid",
+            "tw": "mid",
+            "moved": "flat",
+            "to_next_pct": 6
+          }
         },
         "820150": {
-          "stale": true
+          "basis": "kg",
+          "uv_change_pct": 7.1,
+          "vol_change_pct": -2.6,
+          "share_tw": 6,
+          "share_tw_prev": 4,
+          "share_cn": 40,
+          "share_cn_prev": 50,
+          "stale": false,
+          "band": {
+            "market": "mid",
+            "tw": "mid",
+            "moved": "flat",
+            "to_next_pct": 45
+          }
         },
         "820160": {
-          "stale": true
+          "basis": "kg",
+          "uv_change_pct": 27.6,
+          "vol_change_pct": -34,
+          "share_tw": 8,
+          "share_tw_prev": 6,
+          "share_cn": 33,
+          "share_cn_prev": 41,
+          "stale": false,
+          "band": {
+            "market": "mid",
+            "tw": "mid",
+            "moved": "flat",
+            "to_next_pct": 47
+          }
         },
         "820210": {
-          "stale": true
+          "basis": "kg",
+          "uv_change_pct": -10.7,
+          "vol_change_pct": 9.4,
+          "share_tw": 2,
+          "share_tw_prev": 2,
+          "share_cn": 40,
+          "share_cn_prev": 34,
+          "stale": false,
+          "band": {
+            "market": "mid",
+            "tw": "upper",
+            "moved": "flat",
+            "to_next_pct": 32
+          }
         },
         "821300": {
-          "stale": true
+          "basis": "kg",
+          "uv_change_pct": 5.3,
+          "vol_change_pct": 7.8,
+          "share_tw": 1,
+          "share_tw_prev": 1,
+          "share_cn": 41,
+          "share_cn_prev": 42,
+          "stale": false,
+          "band": {
+            "market": "mid",
+            "tw": null,
+            "moved": "flat",
+            "to_next_pct": 44
+          }
         }
       }
     },
