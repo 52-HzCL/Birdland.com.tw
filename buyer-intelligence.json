@@ -1,8 +1,23 @@
 {
   "version": 1,
-  "edition": "29 Nov 2026, 01:12 UTC",
+  "edition": "30 Nov 2026, 01:13 UTC",
   "news_status": "current",
   "stories": [
+    {
+      "id": "c06d331539a8b97d",
+      "event": "beyond factory profits how china s industrial upgrade can strengthen demand at home",
+      "title": "Beyond factory profits: How China's industrial upgrade can strengthen demand at home",
+      "topic": "china",
+      "date": "2026-11-28",
+      "source": "CGTN",
+      "source_tier": "local English media",
+      "links": [
+        {
+          "source": "CGTN",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNFUzOGhqYXhJNnhzbEdlWGJiNFVocWlSR0luY0ZMWWllTWJMd0JDdEVKSnZYd19PazVsRHB6VXdEZmllaUdjX1lrWXVjQnFLOGVXa0ZyZXZJYUdtR3dCOXhydWtmczZodWllRE84ZFNMcjYwd040LVR3ZGFfUUgwTjR0NHhybU5QOWkxaVVreExZZHNKOENsZ19NN1pobDdXTEVnUklFWWw4Yk44VFBxSXZjSGRDeHdITUk2dWV3OURfMFE?oc=5"
+        }
+      ]
+    },
     {
       "id": "739761a5d707fac5",
       "event": "chinese machinery giants eye full automation in global market push",
@@ -49,36 +64,6 @@
       ]
     },
     {
-      "id": "78e2c454d3abafa2",
-      "event": "italy s textile machinery exporters seek to further enhance ties with china",
-      "title": "Italy's textile machinery exporters seek to further enhance ties with China",
-      "topic": "china",
-      "date": "2026-11-27",
-      "source": "China Daily",
-      "source_tier": "local English media",
-      "links": [
-        {
-          "source": "China Daily",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5PVVRNOVJOUk1QMFN4WmFVRGFqUzNFbVdoenNxOEh2UDRqMVFrTmhScEhpLURwSnZlZGYzZlV2MUU0QWlPUGZKLXdoVmJ2ODhPcGh1TzJqaTRkV0xDRWV4MWlGUEx0V05Fdlkyam03QmxTSURQckY2TmdNUEg5UQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2ec2e52b920e4120",
-      "event": "iran war anxiety sends global container shipping rates soaring",
-      "title": "Iran War Anxiety Sends Global Container Shipping Rates Soaring",
-      "topic": "shipping",
-      "date": "2026-11-27",
-      "source": "EnergyNow.com",
-      "source_tier": "context",
-      "links": [
-        {
-          "source": "EnergyNow.com",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdmtCcm5uQXIxNTktbnI1QW55LWtqTjJvODRGWVJUUS04aW1TNWVhS1FpNVNicW5vWHhxWm1pU0FVYmZQRnNNNXRULUlRTHdQQ2gtaThhS19TVUZwdmZ0WG52SUlDUmRBellYVG96ckZ3WjVNSHp4WGNKV1ZidVA0U0JiS1ZON3VZaFA3UWJpMVJxNFllMElwSQ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "3cf04d50ac5b6874",
       "event": "xeneta us shippers bear the brunt of hormuz driven freight costs",
       "title": "Xeneta: US shippers bear the brunt of Hormuz-driven freight costs",
@@ -94,17 +79,17 @@
       ]
     },
     {
-      "id": "a5d49d487a3b81ff",
-      "event": "news container spot rates set to rise as carriers launch peak season surcharges",
-      "title": "News Container spot rates set to rise as carriers launch peak season surcharges",
-      "topic": "shipping",
+      "id": "78e2c454d3abafa2",
+      "event": "italy s textile machinery exporters seek to further enhance ties with china",
+      "title": "Italy's textile machinery exporters seek to further enhance ties with China",
+      "topic": "china",
       "date": "2026-11-27",
-      "source": "The Loadstar",
-      "source_tier": "context",
+      "source": "China Daily",
+      "source_tier": "local English media",
       "links": [
         {
-          "source": "The Loadstar",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNekp2Y2VqNXdiaW83eVBTYlZmX3R4SjRIMUdCSGQwd2phX2I2QXdMck80MF9TMXh2ckFwYzJKZU1ZYl82aTlHenJqWXpOS3paNUFLbmhKaUlWM2hxSE5IWl9OVXcyNGEtZDFsczYydFVFOHVodHhiblZOT3JoemxzaXlDOTAybk04Z0hhV0kxWTNGbHVFbXVFM0pVemJLR3pf?oc=5"
+          "source": "China Daily",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5PVVRNOVJOUk1QMFN4WmFVRGFqUzNFbVdoenNxOEh2UDRqMVFrTmhScEhpLURwSnZlZGYzZlV2MUU0QWlPUGZKLXdoVmJ2ODhPcGh1TzJqaTRkV0xDRWV4MWlGUEx0V05Fdlkyam03QmxTSURQckY2TmdNUEg5UQ?oc=5"
         }
       ]
     },
@@ -139,6 +124,21 @@
       ]
     },
     {
+      "id": "5a0e108ca2080eb7",
+      "event": "interview green energy ties with china could position namibia as regional manufacturing hub expert says",
+      "title": "Interview: Green energy ties with China could position Namibia as regional manufacturing hub, expert says",
+      "topic": "china",
+      "date": "2026-11-27",
+      "source": "Xinhua",
+      "source_tier": "local English media",
+      "links": [
+        {
+          "source": "Xinhua",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYV9WWkcxRU5mYTBGRGhtd2gzX2RWSzJVbVFON21xZG1ERzhMaHRXOGVDQzUzZ2g2UG45ejdoYmZLTlYyODFCcndYTzRFbTNqa253TExyOFliZnBITTJJbFN3MjA5WVlvVk5NWS16Uk1OZlBkai1kbFloU1RzdTJJd0ZlT2ZlZw?oc=5"
+        }
+      ]
+    },
+    {
       "id": "0467e3d51b4f2c74",
       "event": "china s industrial profits rise 16 in first 10 months driven by high tech manufacturing",
       "title": "China's industrial profits rise 16% in first 10 months, driven by high-tech manufacturing",
@@ -154,17 +154,17 @@
       ]
     },
     {
-      "id": "5a0e108ca2080eb7",
-      "event": "interview green energy ties with china could position namibia as regional manufacturing hub expert says",
-      "title": "Interview: Green energy ties with China could position Namibia as regional manufacturing hub, expert says",
-      "topic": "china",
-      "date": "2026-11-27",
-      "source": "Xinhua",
-      "source_tier": "local English media",
+      "id": "42cbf6f53736a53e",
+      "event": "eu deforestation regulation eudr",
+      "title": "EU Deforestation Regulation (EUDR)",
+      "topic": "tariff",
+      "date": "2026-11-26",
+      "source": "environment.ec.europa.eu",
+      "source_tier": "context",
       "links": [
         {
-          "source": "Xinhua",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYV9WWkcxRU5mYTBGRGhtd2gzX2RWSzJVbVFON21xZG1ERzhMaHRXOGVDQzUzZ2g2UG45ejdoYmZLTlYyODFCcndYTzRFbTNqa253TExyOFliZnBITTJJbFN3MjA5WVlvVk5NWS16Uk1OZlBkai1kbFloU1RzdTJJd0ZlT2ZlZw?oc=5"
+          "source": "environment.ec.europa.eu",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORmdycC1FUGNFT1JNTVU4MnIyXzVkbWpfT0VBU2cyWVphbEpWWmZpbXk0WlFFRFV5TGxwMEpWZkRtSjZhSWpKdm8teEFRLXNnOEplVGgtMm1kZURlcjh5NERGMDJDd3JtQjB6cGhjaXF1ZFpydWFUYTlrMm8ySEg3Wk4ta1U0WEVXWkpN?oc=5"
         }
       ]
     },
@@ -184,17 +184,17 @@
       ]
     },
     {
-      "id": "c57f67edccb8c33a",
-      "event": "transpac ocean rates finally ease us tariff announcement coming but new duties could be months away november 25 2026 update",
-      "title": "Transpac ocean rates finally ease; US tariff announcement coming, but new duties could be months away - November 25, 2026 Update",
-      "topic": "shipping",
+      "id": "b238675c12454e36",
+      "event": "equipment makers see surge in exports",
+      "title": "Equipment makers see surge in exports",
+      "topic": "china",
       "date": "2026-11-26",
-      "source": "Freightos",
-      "source_tier": "context",
+      "source": "China Daily",
+      "source_tier": "local English media",
       "links": [
         {
-          "source": "Freightos",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNbjZfanRQeWNvdXlFeWZGUzNZelMyeUpMSXlsVU5VUnFXM2JPenB0Wk1nM0NnUVpEUnRlVnRiRlk3c3hoWTUtQzkyOVVuU2JYREJIMDBXcWRqeEROV1N2eU5Vb1FvYzZfMks2QWtqbXJRQUtUN1JzMTRqRUFWSUtZRHZBeUNFYUV6NHBURUlTYTdib2lfV3hfamFQdlZHV3QyNGRQbHVUaWZ6NnN1Y01sMjJuU1R5QnZOaXZXbjV4dTVXbDZkdHJMSnUzcnRtSEpRZlpTaFE2LThIdVZLYUxfTW5YTXZzNGM5bWZ1VjFiMGhzLVVVZkxGTkxVbnY?oc=5"
+          "source": "China Daily",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbkhrSTdueTM5elFIYVJ6LWJKd0Rvbl9lclRZQVh5ZFFfX0NhVExqWThacEtCa0l3emtqeGhuZGVHOXozYktKcHdRbzdzRmpzc3BuSW9fS0JCVVJ5enJuTlFtc0taZ2hfNlExd2xGV0Z1UWdoUHhGMWowY2VsZG5kOGR6VWNNcmhGZlVpTGpTRUl5bUhzNGFjMQ?oc=5"
         }
       ]
     },
@@ -229,17 +229,17 @@
       ]
     },
     {
-      "id": "15a05044e6ebc308",
-      "event": "1 billing code 3390 f4 office of the united states trade representative docket nos ustr 2026 0741",
-      "title": "1 Billing Code 3390-F4 OFFICE OF THE UNITED STATES TRADE REPRESENTATIVE Docket Nos. USTR–2026–0741",
-      "topic": "tariff",
+      "id": "d3494a1e6a63f6e1",
+      "event": "xeneta container rate futures now trading in europe",
+      "title": "Xeneta container rate futures now trading in Europe",
+      "topic": "shipping",
       "date": "2026-11-25",
-      "source": "United States Trade Representative (.gov)",
-      "source_tier": "context",
+      "source": "Journal of Commerce",
+      "source_tier": "trade",
       "links": [
         {
-          "source": "United States Trade Representative (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVkhUTzhUMGx4OW5RMFZWdXFTbG04Uno5V0NSdWNld0UzVGxWRzZoN1huQzE1OUlXTXR0T2dPQjJleHpzajVkVUxnY0VlR3VuT3kxNFhEUUpaWXVvZmg5ZWpkUWFkOTcxTkJNQkVvdi1tOEhxdFNLOUZJdllla2JDbk5vWHM?oc=5"
+          "source": "Journal of Commerce",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcEE1bTMzLW9NaU9fUmNVenlCdVgxaUVGcmg0TjFPNTljRi11bk9oMDQxbGJfSUI4NmJHMGJ1eThxMFpvQjlKV2E0b1hLRUQxZFJkYUpzbnBOOF9Lei1Wcm9YUVVZWlFNN2Q0V1lBbjVDV1hhNWxRMS1ORngzQk9xYXJXNWlqbDVjR3lCWkNsNFo?oc=5"
         }
       ]
     },
