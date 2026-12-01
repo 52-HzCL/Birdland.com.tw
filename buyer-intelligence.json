@@ -1,50 +1,118 @@
 {
   "version": 1,
-  "edition": "30 Nov 2026, 01:13 UTC",
+  "edition": "01 Dec 2026, 01:25 UTC",
   "news_status": "current",
   "stories": [
     {
-      "id": "c06d331539a8b97d",
-      "event": "beyond factory profits how china s industrial upgrade can strengthen demand at home",
-      "title": "Beyond factory profits: How China's industrial upgrade can strengthen demand at home",
+      "id": "3bbd0e503cfacaee",
+      "event": "china-pmi-2026-11",
+      "title": "China's manufacturing PMI edges up in Nov",
       "topic": "china",
-      "date": "2026-11-28",
-      "source": "CGTN",
+      "date": "2026-11-30",
+      "source": "China Daily Global Edition",
       "source_tier": "local English media",
       "links": [
         {
-          "source": "CGTN",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNFUzOGhqYXhJNnhzbEdlWGJiNFVocWlSR0luY0ZMWWllTWJMd0JDdEVKSnZYd19PazVsRHB6VXdEZmllaUdjX1lrWXVjQnFLOGVXa0ZyZXZJYUdtR3dCOXhydWtmczZodWllRE84ZFNMcjYwd040LVR3ZGFfUUgwTjR0NHhybU5QOWkxaVVreExZZHNKOENsZ19NN1pobDdXTEVnUklFWWw4Yk44VFBxSXZjSGRDeHdITUk2dWV3OURfMFE?oc=5"
+          "source": "China Daily Global Edition",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa0JZUGxFb3V4cFFnMDVtZEdXLUpLMWp6YjhiZklwLWo1Xzd3VlVibHNXckZka2tqbnROZ3p3bk1RR3doMVVQektQSGVkalZPTXBoc29XU215UFVSZWo5RTEyRXpJai15bFBsNGsyb2tweV9CRVU1ckItT3VsU3ZWOExR?oc=5"
+        },
+        {
+          "source": "China Daily",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPckxtd0tEVmljM2JqcFFLNjl6WGx2QjlpWVRIdW5oSzJ0THd6cndOeG9mWEk5VktWWk5NU0Y1WTcxbENfV2FhSmdBdVdjQUN5bG5lS2EtcUVFUklfY0hpWm1pUnppN19jZGV0NUJfcDZKMkZ5X0dPcjEwTUFoUWpiLWhiWDdHaU81STV3LVdHejJOQzZOc2F6YzR1U3ViYjVMb0Rld3duTXVzVVlmZjR4ajA3QVprQQ?oc=5"
+        },
+        {
+          "source": "Global Times",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nRjgybDhPaE5OVVlqcXZhRkItdWo4enpaeUdoNXFkcktURkQ5bHFUakdOb2dfdmc3RHRUMG1ZUWNxaDc5ZTJqMHkxX01yMWJIOEpTREJwRWdIQkF5bmZMTVZB?oc=5"
         }
       ]
     },
     {
-      "id": "739761a5d707fac5",
-      "event": "chinese machinery giants eye full automation in global market push",
-      "title": "Chinese machinery giants eye full automation in global market push",
+      "id": "4e3c59ae96a7601d",
+      "event": "factory activity rides on resilient high tech sector",
+      "title": "Factory activity rides on resilient high-tech sector",
       "topic": "china",
-      "date": "2026-11-28",
-      "source": "South China Morning Post",
+      "date": "2026-11-30",
+      "source": "China Daily",
       "source_tier": "local English media",
       "links": [
         {
-          "source": "South China Morning Post",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcnhTS2VEdXhyTC0zbGlBSDQ5SGZMRzJSZHpSMEU1cUVSZEppUVVsMng2dXBsTExfWHRYWThNNUtzcU11d0duMzRKdFU5ZTVjYkN5OTViekhGLUU1UFY3dGZPRkdYeFk0UzdhTWwyei1ncHg1UVVwdnczUUd4OUJLeFI4WFQxZ1FmLUVMYklXM2J0YlA1aURzUXZCQVBCVjBBb0FnajFQNlk0M09qMWxxSS1xMmtkc2JWNVFDM0xsNHJKUjI5VDN1VTB5aHJNUmZhaENIckRkR3NYT0twUFp6RQ?oc=5"
+          "source": "China Daily",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jZkYxNDloV0VkS1VJTTFsQ21CS2xzYWZLaHNMamMtSmFLTUlJWi1YTXJORWpTZGZVWVljSWFLVC1BZ0NSQm1GdTRabmI0WUlaVkx0aTgxQ3VVbkxNMFFGQkV2WldKVTJ5aWItOE15SHZyOVMyMUtKeWdDcngwZw?oc=5"
         }
       ]
     },
     {
-      "id": "7539be233393973d",
-      "event": "what s driving chinese carmaker byd s plan to buy a factory in france",
-      "title": "What’s driving Chinese carmaker BYD’s plan to buy a factory in France?",
+      "id": "244e640cba97f8f5",
+      "event": "hormuz crisis pushes container shipping spot rates up 300 to us west coast",
+      "title": "Hormuz crisis pushes container shipping spot rates up 300% to US West Coast",
+      "topic": "shipping",
+      "date": "2026-11-30",
+      "source": "FreightWaves",
+      "source_tier": "trade",
+      "links": [
+        {
+          "source": "FreightWaves",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOXlzWmNTNWc5ek04RUg1UncxSGRTa3B0Qmg5QkVNR2IxQl9NQ3hQT1FYNFlOendtVzJHZDkxUWZTbFRIcmZGWG92cV8tN3VyOW1vallCcXM0SllZbU0zTUFJb0ZPQXlMNEs2YkVHTEU1alFWejZqdlk1T1JGanZGemRZX0RMZXdwdFg1eEstVWt1MG9yc0N1Q1BCbE8tdnBQWWdwbnJTZG5jSlM0?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d55f1e3aa08eda8d",
+      "event": "china s factory activity remains in contraction",
+      "title": "China’s Factory Activity Remains in Contraction",
       "topic": "china",
-      "date": "2026-11-28",
-      "source": "South China Morning Post",
+      "date": "2026-11-30",
+      "source": "Caixin Global",
       "source_tier": "local English media",
       "links": [
         {
-          "source": "South China Morning Post",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNR1RSRkVTZl9Qb2t3SnVoSlFBdnYwOTNtMGM2ZzNFWXJEb2RxUGhsSU1qOU9XRVJuUFlqbG9JRjl3Z1RJeGhWVzFaLU5OeklJRUdGMHVoQVBHR1E1VEI5WWlFVENMZlNJaGxUYzd4bEIxa3JTYzZ4UGFkeGlwS2I1OVdZNXB6dC1HN3JJelpvUlZEejVueWhBQml0NDlsOUxIMWlTN2JCdmptWnBhY1VadzBtb0lERnZKcjVKZWVKNFNoWThaR2RSb0FxMFAzNEE4Rjlmb1FHdWd2bEnSAdsBQVVfeXFMTVV5TGZlVWZiaEFVZmxUcXRBZGVfQ3p5b0FQVElHQTJGdDdBQjY2MVBybjV1TUtWQnNiOXQ3TzBBZVBxWVYxNkxqSjVSS1dLY1JpLTNnY3g2eHo0ZUZKeFZQZ3RCQmtLX1BOVGpHdDJTYUx0SVVxLWpsNTUwRlRrT3pwVWVJOEo4eVU1bi0zOU9Xdzl6VzRuU2VCaU02OHNkQ3JCNjdJY1JKVFZCT21jbmpOYXhEWHktM21uTkR6TDhXUXJfRG5jTkJ4ZjY3eDV2SDBoQmxSenhOQmtN?oc=5"
+          "source": "Caixin Global",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOTdndWlqWEJ3THVMRVQyMkRMYnlKdVhURThqX21Db01XMk43dzNnMDBORVY5RTRrOUdZb3VuSUZIdWZrWmotXzNBbkFTUTVZbFZNemlqbkdzSm9FZ3AwSmI5WGJIanNRR2tCWXJkSEFyZTZYRXltZXA4akhTNUdvOVZjWFBZT0Q4c3Y4RWZvOElaODBYaXhxMkFBZHl0QmJwb2FB?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "1a8e4e618af094fa",
+      "event": "india s industrial production grows 13 2 pct in oct",
+      "title": "India's industrial production grows 13.2 pct in Oct.",
+      "topic": "china",
+      "date": "2026-11-30",
+      "source": "Xinhua",
+      "source_tier": "local English media",
+      "links": [
+        {
+          "source": "Xinhua",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcFhXSW9tS091TWNybE1iclQ2Q3N3SHNwREgxWTR3bDhoMGFMRDZtTWlsS1ExNXRNSVpJdklZLUM0bVRXOVRUTmQzazNzckJOM0QybDhtUGYxcl9XMnpIN3Fmd2pZQzh4U3J1ZDlGX3hLOUVxbjhqa1lwQWt6ZVBjLVNsVm9hRmJwYzlFZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "aabe05be488afbc7",
+      "event": "china aims to double biomanufacturing output value by 2030",
+      "title": "China aims to double biomanufacturing output value by 2030",
+      "topic": "china",
+      "date": "2026-11-30",
+      "source": "Xinhua",
+      "source_tier": "local English media",
+      "links": [
+        {
+          "source": "Xinhua",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5zM1I3eFF6ZFhMT1dXVEhRdnN5R0dIdWVwbm1aNzlVSXlNQjJTS0NLVnZZaXFLNkNJWVM2aFZma3BfUV8zUkNNRWQtUksxalZiT0U2SHFwWjJpeElCUUNkR015U1JCV1g1WUlyYWVfNHpTODJQck1BbExaTDA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c564e27268ff4780",
+      "event": "iran war anxiety sends global container shipping rates soaring",
+      "title": "Iran War Anxiety Sends Global Container Shipping Rates Soaring",
+      "topic": "shipping",
+      "date": "2026-11-28",
+      "source": "EnergyNow.com",
+      "source_tier": "context",
+      "links": [
+        {
+          "source": "EnergyNow.com",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdmtCcm5uQXIxNTktbnI1QW55LWtqTjJvODRGWVJUUS04aW1TNWVhS1FpNVNicW5vWHhxWm1pU0FVYmZQRnNNNXRULUlRTHdQQ2gtaThhS19TVUZwdmZ0WG52SUlDUmRBellYVG96ckZ3WjVNSHp4WGNKV1ZidVA0U0JiS1ZON3VZaFA3UWJpMVJxNFllMElwSQ?oc=5"
         }
       ]
     },
@@ -79,81 +147,6 @@
       ]
     },
     {
-      "id": "78e2c454d3abafa2",
-      "event": "italy s textile machinery exporters seek to further enhance ties with china",
-      "title": "Italy's textile machinery exporters seek to further enhance ties with China",
-      "topic": "china",
-      "date": "2026-11-27",
-      "source": "China Daily",
-      "source_tier": "local English media",
-      "links": [
-        {
-          "source": "China Daily",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5PVVRNOVJOUk1QMFN4WmFVRGFqUzNFbVdoenNxOEh2UDRqMVFrTmhScEhpLURwSnZlZGYzZlV2MUU0QWlPUGZKLXdoVmJ2ODhPcGh1TzJqaTRkV0xDRWV4MWlGUEx0V05Fdlkyam03QmxTSURQckY2TmdNUEg5UQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "c6d4b7997deb2012",
-      "event": "china keen to up exports in services",
-      "title": "China keen to up exports in services",
-      "topic": "china",
-      "date": "2026-11-27",
-      "source": "China Daily",
-      "source_tier": "local English media",
-      "links": [
-        {
-          "source": "China Daily",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBBYUUyWXppZ0l2akJxTVFnUERMUjBjWmFRQVdLQWJ5OWVhd3FvNW84UFBlc3pRMm15WUU3R0VvcUdoZWdWbUtpMm9hODNPRDc1eXRlR0xTWDRORDlydUU4cXh1STllb1dfUnM2VGpaQnZBdTFpSmU4S1Q4U20ydw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "d3b2a278c775f160",
-      "event": "china s industrial profit growth hits five month high as high tech manufacturing leads gains",
-      "title": "China's industrial profit growth hits five-month high as high-tech manufacturing leads gains",
-      "topic": "china",
-      "date": "2026-11-27",
-      "source": "Global Times",
-      "source_tier": "local English media",
-      "links": [
-        {
-          "source": "Global Times",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBSNDVYSHVkbEEyNjBHMXFkUDFaWl9qZ3A1VWJId3hpQ0ZQRkF5UERPU0NVNHhaaEJENGgzMER5Wld1Y2JPV3BJZm9JeHdnNFMxVEdPbG5hSUw4ZDBqU0g2MzBn?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "5a0e108ca2080eb7",
-      "event": "interview green energy ties with china could position namibia as regional manufacturing hub expert says",
-      "title": "Interview: Green energy ties with China could position Namibia as regional manufacturing hub, expert says",
-      "topic": "china",
-      "date": "2026-11-27",
-      "source": "Xinhua",
-      "source_tier": "local English media",
-      "links": [
-        {
-          "source": "Xinhua",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYV9WWkcxRU5mYTBGRGhtd2gzX2RWSzJVbVFON21xZG1ERzhMaHRXOGVDQzUzZ2g2UG45ejdoYmZLTlYyODFCcndYTzRFbTNqa253TExyOFliZnBITTJJbFN3MjA5WVlvVk5NWS16Uk1OZlBkai1kbFloU1RzdTJJd0ZlT2ZlZw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "0467e3d51b4f2c74",
-      "event": "china s industrial profits rise 16 in first 10 months driven by high tech manufacturing",
-      "title": "China's industrial profits rise 16% in first 10 months, driven by high-tech manufacturing",
-      "topic": "china",
-      "date": "2026-11-27",
-      "source": "Global Times",
-      "source_tier": "local English media",
-      "links": [
-        {
-          "source": "Global Times",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5N2Q4TG12aFpLSnFlVWp2dTVIUG41NExGbXU0R01OMTNEQk5GZmhzd2xyNDNnRkpBWk1kUG5ua0RKWlNnOGFmOEp6QVZZekFXSHlDSjVHT0VZcjdRaVBDNWd3?oc=5"
-        }
-      ]
-    },
-    {
       "id": "42cbf6f53736a53e",
       "event": "eu deforestation regulation eudr",
       "title": "EU Deforestation Regulation (EUDR)",
@@ -165,36 +158,6 @@
         {
           "source": "environment.ec.europa.eu",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORmdycC1FUGNFT1JNTVU4MnIyXzVkbWpfT0VBU2cyWVphbEpWWmZpbXk0WlFFRFV5TGxwMEpWZkRtSjZhSWpKdm8teEFRLXNnOEplVGgtMm1kZURlcjh5NERGMDJDd3JtQjB6cGhjaXF1ZFpydWFUYTlrMm8ySEg3Wk4ta1U0WEVXWkpN?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "73816f345efcd95e",
-      "event": "weekly ocean freight market update 27 november 2026",
-      "title": "Weekly ocean freight market update: 27 November 2026",
-      "topic": "shipping",
-      "date": "2026-11-26",
-      "source": "Xeneta",
-      "source_tier": "context",
-      "links": [
-        {
-          "source": "Xeneta",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WYURuSGkwYmhqSUZJd1l1dHRaOENNR2d3bUJIQTBXMEpfcDdDSzZ1UlRjS0F3NDh1UG9FdHV2RHpTWEllU1F2eGFkQ19pTFhidWNBSmcyS21xMF9MX0t3MmhWY1ZUM2lWMjlVZHozMHdrdW1q?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "b238675c12454e36",
-      "event": "equipment makers see surge in exports",
-      "title": "Equipment makers see surge in exports",
-      "topic": "china",
-      "date": "2026-11-26",
-      "source": "China Daily",
-      "source_tier": "local English media",
-      "links": [
-        {
-          "source": "China Daily",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbkhrSTdueTM5elFIYVJ6LWJKd0Rvbl9lclRZQVh5ZFFfX0NhVExqWThacEtCa0l3emtqeGhuZGVHOXozYktKcHdRbzdzRmpzc3BuSW9fS0JCVVJ5enJuTlFtc0taZ2hfNlExd2xGV0Z1UWdoUHhGMWowY2VsZG5kOGR6VWNNcmhGZlVpTGpTRUl5bUhzNGFjMQ?oc=5"
         }
       ]
     },
@@ -214,9 +177,9 @@
       ]
     },
     {
-      "id": "289c85a1da7b82c0",
-      "event": "untitled",
-      "title": "Untitled",
+      "id": "15a05044e6ebc308",
+      "event": "1 billing code 3390 f4 office of the united states trade representative docket nos ustr 2026 0741",
+      "title": "1 Billing Code 3390-F4 OFFICE OF THE UNITED STATES TRADE REPRESENTATIVE Docket Nos. USTR–2026–0741",
       "topic": "tariff",
       "date": "2026-11-25",
       "source": "United States Trade Representative (.gov)",
@@ -224,22 +187,7 @@
       "links": [
         {
           "source": "United States Trade Representative (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYmRKN1dLUkpHZGhDQ1lqYkl4cHlXZmZtNWY3Q241YlhrVUI4RHBHNEZGVmtva2pabXFrYm5YdGk0RFFyOTMzSm01RXVEWHRDbkotdUprSFJ1RVp3VjhISWZ1ZTVHN1duSE9Rb0M5M1hkUGlGUUtkeVJXWjdNcGNCd3h4YzFzeDRsUUlMT19ldXNZQWFLRjUtSFJydGlrTWx2YWlvYWVOSjNMa0VCS29sSzBzTnd1aGczbkFYNUJ5bmhSR1RoQmIzZEszbks2bEx5STJpN0lhWQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "d3494a1e6a63f6e1",
-      "event": "xeneta container rate futures now trading in europe",
-      "title": "Xeneta container rate futures now trading in Europe",
-      "topic": "shipping",
-      "date": "2026-11-25",
-      "source": "Journal of Commerce",
-      "source_tier": "trade",
-      "links": [
-        {
-          "source": "Journal of Commerce",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcEE1bTMzLW9NaU9fUmNVenlCdVgxaUVGcmg0TjFPNTljRi11bk9oMDQxbGJfSUI4NmJHMGJ1eThxMFpvQjlKV2E0b1hLRUQxZFJkYUpzbnBOOF9Lei1Wcm9YUVVZWlFNN2Q0V1lBbjVDV1hhNWxRMS1ORngzQk9xYXJXNWlqbDVjR3lCWkNsNFo?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVkhUTzhUMGx4OW5RMFZWdXFTbG04Uno5V0NSdWNld0UzVGxWRzZoN1huQzE1OUlXTXR0T2dPQjJleHpzajVkVUxnY0VlR3VuT3kxNFhEUUpaWXVvZmg5ZWpkUWFkOTcxTkJNQkVvdi1tOEhxdFNLOUZJdllla2JDbk5vWHM?oc=5"
         }
       ]
     },
