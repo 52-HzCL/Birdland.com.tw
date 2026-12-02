@@ -1,8 +1,143 @@
 {
   "version": 1,
-  "edition": "01 Dec 2026, 01:25 UTC",
+  "edition": "02 Dec 2026, 22:34 UTC",
   "news_status": "current",
   "stories": [
+    {
+      "id": "ad0242389c03c8ca",
+      "event": "vietnam s industrial production up around 13 pct in 11 months",
+      "title": "Vietnam's industrial production up around 13 pct in 11 months",
+      "topic": "china",
+      "date": "2026-12-02",
+      "source": "Xinhua",
+      "source_tier": "local English media",
+      "links": [
+        {
+          "source": "Xinhua",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWVpiZWx6aDhsbWZhRkE0WE5fY3hMdjh5MTFKc2tsTzE0bFVuSW92Z1p3SlFNOWxSSjZzT0E3UmtEaFhfdDhjLVYybzcwT0h1TDQxMk50dFc4UVNmaWRuX2p3N3lpM0hRRkRKZVFxd1VSLUZLTjZzZkU5VkZDUjI4eW9yYUJ3VmlrQTRFTQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "224de8bc9fa95853",
+      "event": "exclusive pernod takes india to court over bulk scotch imports amid india uk standoff",
+      "title": "EXCLUSIVE: Pernod takes India to court over bulk Scotch imports amid India-UK standoff",
+      "topic": "tariff",
+      "date": "2026-12-02",
+      "source": "Reuters",
+      "source_tier": "trade",
+      "links": [
+        {
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZzBsaFBoTXhGVlhQNktLYlFKUURhTzRUVUlXa2VNQUdLcWJHUGlDdkE1dHVwMUdua0FoY3Q3dmdsQXo3YmttTlFvOFpYMm94eWx6dmJScTBHUHhPbnpWRHctQ2taSXZaLVFwUmxfRzJzUU1QM0xOLUtsUVd3R0xRZjZlYXlXMmY3dXVsbXNMLTlTSjlOWlNOeVlVM0lxVzY5NEJEVUJTcTFFbENFLTRlR0tkdzNXNkhseVppSQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "73e59bb9f1ef0c0a",
+      "event": "container shipping faces capacity and freight rate uncertainty ahead of 2027",
+      "title": "Container shipping faces capacity and freight rate uncertainty ahead of 2027",
+      "topic": "shipping",
+      "date": "2026-12-02",
+      "source": "FreshPlaza",
+      "source_tier": "context",
+      "links": [
+        {
+          "source": "FreshPlaza",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObk1naGdFemlKMGV4RXhzaGt6Qnp3bnhZeHZoSDg3dGROQmVNbm1oajZicFlQdDJRbTd5WmRBU0NFekRxY0RtaFZsUVh1eEtxT3NLVTJfZWxZOEp3RXN4VFVKZHBYeWxpLW0zSmlHSzFxUjJmb0M2V2dCNXo4bEp5eURQUl9LZWVYNHIzVDZ5d1J1SjVBTWxzbk40YzNra3NMSGRFN1c0cnN5cVVYcG5sWUdGU3BDTHpwR1V4SEtCdzhtLVIwWjM1bDBNT1JaSGc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "7779b6a0e4fc18fc",
+      "event": "container freight rates show mixed trends as u s route weakens",
+      "title": "Container Freight Rates Show Mixed Trends as U.S. Route Weakens",
+      "topic": "shipping",
+      "date": "2026-12-02",
+      "source": "조선일보",
+      "source_tier": "context",
+      "links": [
+        {
+          "source": "조선일보",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR0E5NTU1YXhISElmQW1McTFXbEdydVpKUDVmd3U3WVNvbDRwM0lDMXF6djNINkNSMHBDWFVQUUpUcE5GbFE1cFNxUWhOb3dYQkhXZDNZNE5vVmpxOTV4TEJHQTRlVWN1X3gxc2lkRTdhaklqUkdIMmlGSWxYaGttWnZ3U2hZSEpr?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "967d9573a53053a4",
+      "event": "rate of manufacturing growth slows",
+      "title": "Rate of manufacturing growth slows",
+      "topic": "taiwan",
+      "date": "2026-12-01",
+      "source": "Taipei Times",
+      "source_tier": "local English media",
+      "links": [
+        {
+          "source": "Taipei Times",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pMXpRbHpUMWRIYlBwLXFZUXBETjZ4bzZjWVJtU2xEd0Jqbk9teGRRT0E4bnVNM19Kcmp4V0hCVnZkY1h4MksyMFVnbi0waHYydF96LVhNdklQbTE5c1hJX2Q0Q0NTOXljT3pTcE01OXRiZ3cyMUE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "a260e834cd314cbe",
+      "event": "china keen to up exports in services",
+      "title": "China keen to up exports in services",
+      "topic": "china",
+      "date": "2026-12-01",
+      "source": "China Daily",
+      "source_tier": "local English media",
+      "links": [
+        {
+          "source": "China Daily",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaEc5Z0d1a3JLemRsS2Faa19MSmV2SXp1RC1RbFNuYVFDbkQ1VVVfZWx3MG9FWUlJRjBUYlg5WDNJZ3BSV2tRSmVtalJ1VU5RMXhpRjIyM1YwODQ4M1ltdkRFeS05REV3OU1EdU1uaXVpellCMGxQVFE1UWQ1NjVrai1tWQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "02f4e1515874b779",
+      "event": "china-pmi-2026-12",
+      "title": "Manufacturing extends expansion streak",
+      "topic": "china",
+      "date": "2026-12-01",
+      "source": "China Daily",
+      "source_tier": "local English media",
+      "links": [
+        {
+          "source": "China Daily",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hOEhvMjVIWmFPcEFaZ1hsUUowMFc4anFxZVVpNzJsZFhDX0tVQ3dwam13bXhfa3pFMHZLMkZCamlMRUVHdmtCRG1QZndGQkU0TmVaYTNBOG1XNk1NNm03T0tXaFBpc0FObktOY0ZXOVRnNXZjRUNRWm9GZWhidw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "4e924ce3860c6f6a",
+      "event": "what 2027 holds for container shipping",
+      "title": "What 2027 Holds for Container Shipping",
+      "topic": "shipping",
+      "date": "2026-12-01",
+      "source": "Czapp",
+      "source_tier": "context",
+      "links": [
+        {
+          "source": "Czapp",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMWhaNDRBYkx1cU5GLWY3QTk5bTV2bkpMeloxWGZlRk9rbkpkY1lIUk01em1TSkxWcVd3R21tc2NVRkNoS2NwWFE2Qkk3UE05dTRNaUktRlJNZ2prdE9jUnpmM0hYeS1GNEVzQkdkck1aMzF5NHV2WE5ETXZSQ2djVUNxcUk?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "244e640cba97f8f5",
+      "event": "hormuz crisis pushes container shipping spot rates up 300 to us west coast",
+      "title": "Hormuz crisis pushes container shipping spot rates up 300% to US West Coast",
+      "topic": "shipping",
+      "date": "2026-11-30",
+      "source": "FreightWaves",
+      "source_tier": "trade",
+      "links": [
+        {
+          "source": "FreightWaves",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOXlzWmNTNWc5ek04RUg1UncxSGRTa3B0Qmg5QkVNR2IxQl9NQ3hQT1FYNFlOendtVzJHZDkxUWZTbFRIcmZGWG92cV8tN3VyOW1vallCcXM0SllZbU0zTUFJb0ZPQXlMNEs2YkVHTEU1alFWejZqdlk1T1JGanZGemRZX0RMZXdwdFg1eEstVWt1MG9yc0N1Q1BCbE8tdnBQWWdwbnJTZG5jSlM0?oc=5"
+        }
+      ]
+    },
     {
       "id": "3bbd0e503cfacaee",
       "event": "china-pmi-2026-11",
@@ -42,21 +177,6 @@
       ]
     },
     {
-      "id": "244e640cba97f8f5",
-      "event": "hormuz crisis pushes container shipping spot rates up 300 to us west coast",
-      "title": "Hormuz crisis pushes container shipping spot rates up 300% to US West Coast",
-      "topic": "shipping",
-      "date": "2026-11-30",
-      "source": "FreightWaves",
-      "source_tier": "trade",
-      "links": [
-        {
-          "source": "FreightWaves",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOXlzWmNTNWc5ek04RUg1UncxSGRTa3B0Qmg5QkVNR2IxQl9NQ3hQT1FYNFlOendtVzJHZDkxUWZTbFRIcmZGWG92cV8tN3VyOW1vallCcXM0SllZbU0zTUFJb0ZPQXlMNEs2YkVHTEU1alFWejZqdlk1T1JGanZGemRZX0RMZXdwdFg1eEstVWt1MG9yc0N1Q1BCbE8tdnBQWWdwbnJTZG5jSlM0?oc=5"
-        }
-      ]
-    },
-    {
       "id": "d55f1e3aa08eda8d",
       "event": "china s factory activity remains in contraction",
       "title": "China’s Factory Activity Remains in Contraction",
@@ -68,51 +188,6 @@
         {
           "source": "Caixin Global",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOTdndWlqWEJ3THVMRVQyMkRMYnlKdVhURThqX21Db01XMk43dzNnMDBORVY5RTRrOUdZb3VuSUZIdWZrWmotXzNBbkFTUTVZbFZNemlqbkdzSm9FZ3AwSmI5WGJIanNRR2tCWXJkSEFyZTZYRXltZXA4akhTNUdvOVZjWFBZT0Q4c3Y4RWZvOElaODBYaXhxMkFBZHl0QmJwb2FB?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "1a8e4e618af094fa",
-      "event": "india s industrial production grows 13 2 pct in oct",
-      "title": "India's industrial production grows 13.2 pct in Oct.",
-      "topic": "china",
-      "date": "2026-11-30",
-      "source": "Xinhua",
-      "source_tier": "local English media",
-      "links": [
-        {
-          "source": "Xinhua",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcFhXSW9tS091TWNybE1iclQ2Q3N3SHNwREgxWTR3bDhoMGFMRDZtTWlsS1ExNXRNSVpJdklZLUM0bVRXOVRUTmQzazNzckJOM0QybDhtUGYxcl9XMnpIN3Fmd2pZQzh4U3J1ZDlGX3hLOUVxbjhqa1lwQWt6ZVBjLVNsVm9hRmJwYzlFZw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "aabe05be488afbc7",
-      "event": "china aims to double biomanufacturing output value by 2030",
-      "title": "China aims to double biomanufacturing output value by 2030",
-      "topic": "china",
-      "date": "2026-11-30",
-      "source": "Xinhua",
-      "source_tier": "local English media",
-      "links": [
-        {
-          "source": "Xinhua",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5zM1I3eFF6ZFhMT1dXVEhRdnN5R0dIdWVwbm1aNzlVSXlNQjJTS0NLVnZZaXFLNkNJWVM2aFZma3BfUV8zUkNNRWQtUksxalZiT0U2SHFwWjJpeElCUUNkR015U1JCV1g1WUlyYWVfNHpTODJQck1BbExaTDA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "c564e27268ff4780",
-      "event": "iran war anxiety sends global container shipping rates soaring",
-      "title": "Iran War Anxiety Sends Global Container Shipping Rates Soaring",
-      "topic": "shipping",
-      "date": "2026-11-28",
-      "source": "EnergyNow.com",
-      "source_tier": "context",
-      "links": [
-        {
-          "source": "EnergyNow.com",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdmtCcm5uQXIxNTktbnI1QW55LWtqTjJvODRGWVJUUS04aW1TNWVhS1FpNVNicW5vWHhxWm1pU0FVYmZQRnNNNXRULUlRTHdQQ2gtaThhS19TVUZwdmZ0WG52SUlDUmRBellYVG96ckZ3WjVNSHp4WGNKV1ZidVA0U0JiS1ZON3VZaFA3UWJpMVJxNFllMElwSQ?oc=5"
         }
       ]
     },
@@ -132,32 +207,17 @@
       ]
     },
     {
-      "id": "3cf04d50ac5b6874",
-      "event": "xeneta us shippers bear the brunt of hormuz driven freight costs",
-      "title": "Xeneta: US shippers bear the brunt of Hormuz-driven freight costs",
-      "topic": "shipping",
-      "date": "2026-11-27",
-      "source": "safety4sea",
-      "source_tier": "context",
-      "links": [
-        {
-          "source": "safety4sea",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaUg5YTFDZG5LMUZaQko3S0Rqb3F6TEVsZkphT21CVVFCZWZYZFdjbmFKQW1lLTFuYzV0NlJmbHllUVZJYjhHaDBmY2tLcnkzeTFOVXIwOUYxMzV2OENlWnlocURnNG10US1qMWRhVW8xMkwyRXNPVFIwX2NvZGNObkZwVUt4MEFHUFppbGVzYkRxZw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "42cbf6f53736a53e",
-      "event": "eu deforestation regulation eudr",
-      "title": "EU Deforestation Regulation (EUDR)",
+      "id": "15a05044e6ebc308",
+      "event": "1 billing code 3390 f4 office of the united states trade representative docket nos ustr 2026 0741",
+      "title": "1 Billing Code 3390-F4 OFFICE OF THE UNITED STATES TRADE REPRESENTATIVE Docket Nos. USTR–2026–0741",
       "topic": "tariff",
-      "date": "2026-11-26",
-      "source": "environment.ec.europa.eu",
+      "date": "2026-11-25",
+      "source": "United States Trade Representative (.gov)",
       "source_tier": "context",
       "links": [
         {
-          "source": "environment.ec.europa.eu",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORmdycC1FUGNFT1JNTVU4MnIyXzVkbWpfT0VBU2cyWVphbEpWWmZpbXk0WlFFRFV5TGxwMEpWZkRtSjZhSWpKdm8teEFRLXNnOEplVGgtMm1kZURlcjh5NERGMDJDd3JtQjB6cGhjaXF1ZFpydWFUYTlrMm8ySEg3Wk4ta1U0WEVXWkpN?oc=5"
+          "source": "United States Trade Representative (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVkhUTzhUMGx4OW5RMFZWdXFTbG04Uno5V0NSdWNld0UzVGxWRzZoN1huQzE1OUlXTXR0T2dPQjJleHpzajVkVUxnY0VlR3VuT3kxNFhEUUpaWXVvZmg5ZWpkUWFkOTcxTkJNQkVvdi1tOEhxdFNLOUZJdllla2JDbk5vWHM?oc=5"
         }
       ]
     },
@@ -177,47 +237,17 @@
       ]
     },
     {
-      "id": "15a05044e6ebc308",
-      "event": "1 billing code 3390 f4 office of the united states trade representative docket nos ustr 2026 0741",
-      "title": "1 Billing Code 3390-F4 OFFICE OF THE UNITED STATES TRADE REPRESENTATIVE Docket Nos. USTR–2026–0741",
-      "topic": "tariff",
-      "date": "2026-11-25",
-      "source": "United States Trade Representative (.gov)",
-      "source_tier": "context",
-      "links": [
-        {
-          "source": "United States Trade Representative (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVkhUTzhUMGx4OW5RMFZWdXFTbG04Uno5V0NSdWNld0UzVGxWRzZoN1huQzE1OUlXTXR0T2dPQjJleHpzajVkVUxnY0VlR3VuT3kxNFhEUUpaWXVvZmg5ZWpkUWFkOTcxTkJNQkVvdi1tOEhxdFNLOUZJdllla2JDbk5vWHM?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "e9d7bce282963434",
+      "id": "8c9925b0b0bf6706",
       "event": "export orders increase to record high",
       "title": "Export orders increase to record high",
       "topic": "taiwan",
-      "date": "2026-11-20",
+      "date": "2026-11-21",
       "source": "Taipei Times",
       "source_tier": "local English media",
       "links": [
         {
           "source": "Taipei Times",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxV0lZNXEzbmtBNFEtbWctaXhtZ2R6dElQUm9ldi1iMnVFMjZHSUQtQlZqaTVlZEVxcUhnVjVVWlhad2xqOTZiMHpxUS1Sdk1OLWxqa05rOW9MNmNEbmwxd3FHSGZlVVFXRjBScGV1d2ZsNTJGNnc?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "f86bda86b65d6e2d",
-      "event": "machinery exports surpass nt 1tn in first 10 months",
-      "title": "Machinery exports surpass NT$1tn in first 10 months",
-      "topic": "taiwan",
-      "date": "2026-11-11",
-      "source": "Taipei Times",
-      "source_tier": "local English media",
-      "links": [
-        {
-          "source": "Taipei Times",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4Q3VjcnJ6anhEcDNQV3hrRGNvem5YelB6VVlEamppTnlEbm5yb0tEaTBCMVVpR1hWUmRneVRnMDZ0UVZzY0toSU83WjNNbzR4MkQzSW1LcjFuOTBVQjlJQUNqTnN5VU82TUVmSjA4OWJPRExyY3c?oc=5"
         }
       ]
     }
