@@ -1,8 +1,53 @@
 {
   "version": 1,
-  "edition": "02 Dec 2026, 22:34 UTC",
+  "edition": "04 Dec 2026, 01:53 UTC",
   "news_status": "current",
   "stories": [
+    {
+      "id": "12e586d5a0e71c21",
+      "event": "nan ya plastics applies polymer technology to medical products",
+      "title": "Nan Ya Plastics applies polymer technology to medical products",
+      "topic": "taiwan",
+      "date": "2026-12-03",
+      "source": "Taiwan News",
+      "source_tier": "local English media",
+      "links": [
+        {
+          "source": "Taiwan News",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDWXlBZzY0eS1jcllyLU9xRzVZVDlsNjlyUDZINjRvVGNiWW13eVBGanhta054U3VmRmZBZ3kwS1g1M0FfNVBVSEZyT3pNNjVuWnFHUFJFQXQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "4bc2fe671bce0778",
+      "event": "chinese firm launches commercial space station to test manufacturing in orbit",
+      "title": "Chinese firm launches commercial space station to test manufacturing in orbit",
+      "topic": "china",
+      "date": "2026-12-03",
+      "source": "South China Morning Post",
+      "source_tier": "local English media",
+      "links": [
+        {
+          "source": "South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZW94eF9XenJSaW5WRzBUY3pfZThkTTFtWlA0VWM5Ml9VOFhYV2thM1pNMU52MkJ5YmpZX252U2Nvd1dsUk9hQVdQUlpJcXJ6WGtmTlRZV2h2UmI1bnFEQTB4SU5RRmRBTHBUbE81NXhVT2dtNGFOT2p5emp0Q29aZGFiWjU1VWhLRDcybm9ZalIwbG9XZ1RXQ01KQ0NEcGdkc1pDVmJPM1ZiMW9jRUxOTkFnS0VJX2NlMkFrVS1VY2VXRk9kSXfSAcYBQVVfeXFMT1pPZjJFd19oTGJEV2JHMzQtaGlOY0RSeFRLeEs0cTYxRFk0NjcxNjkzXzJTOFRxanBIYnhzdzhiVWYwVjZEQm0wZEkyUkZTRlRrM2VJdlJzSVhDdVZGYktjN1hjXzBCUTRpZ0UxT201OFJoTm1wSUMteDN5N1RBWDFzSFQwOFZYdWRuTF91bUROUlczOVRnLWY0TVQxdFhLQXpIYUw3OXlTQ0tqZ3hhakx2VVljZE1yMXhmUXdNUkNuRmVYOFVn?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "bb0fc1828172c3ad",
+      "event": "byd boss meets hungary leader after chill ahead of factory opening",
+      "title": "BYD boss meets Hungary leader after chill ahead of factory opening",
+      "topic": "china",
+      "date": "2026-12-03",
+      "source": "South China Morning Post",
+      "source_tier": "local English media",
+      "links": [
+        {
+          "source": "South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPajJhWm9OMjhJb2dobVhBdWktbUprWGN5cnRsWkpoVGlGUHFFbnQ3MW9OQVp5a0hYc2xsU2lrNDdnV0hnekQ5NXpXZkZJSzFONXktTW1PMmpGSWtRVDlHeXVydURjUVEyVHhXNFI0SmVLSm1jd2N6UWtsYzV6bE4xM2tRdFNyc2poN1l1VHVYZDBCZGdRTDFTalozRWdWZFNuN2Z2ZjNRd0ZCVHhaNEpEcmlVNkdBMmEydGs2QmZZV2ptUFctZVVwUmVFMVNmcS12Sk41SdIB1AFBVV95cUxQZmw0dC12cGVwRTRENGlRckt3VHJoamozbWE4Z0xmY0xGaUcwZ3ZZd3FPR0lPNkF5SzI1YlRFcWFzeGxEbk02aDhCajlxUFR0QXdQMUd3TnJ2RHFHLTlyZkttNC0wa0puZVFhc09FQ2VmNHVqcGUtS0FicHpqQTlKUjFjT1dON1B2b0ZSbWMyTjhXbnpvX1BpcnZNRzZET1JwNEd1ZzY2VDBPWFJFVkhtZmFuLUxWbTJUc2dvRkZuMFVTRVZOUFhWaEp1OUhnS2JaQUVuLQ?oc=5"
+        }
+      ]
+    },
     {
       "id": "ad0242389c03c8ca",
       "event": "vietnam s industrial production up around 13 pct in 11 months",
@@ -15,21 +60,6 @@
         {
           "source": "Xinhua",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWVpiZWx6aDhsbWZhRkE0WE5fY3hMdjh5MTFKc2tsTzE0bFVuSW92Z1p3SlFNOWxSSjZzT0E3UmtEaFhfdDhjLVYybzcwT0h1TDQxMk50dFc4UVNmaWRuX2p3N3lpM0hRRkRKZVFxd1VSLUZLTjZzZkU5VkZDUjI4eW9yYUJ3VmlrQTRFTQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "224de8bc9fa95853",
-      "event": "exclusive pernod takes india to court over bulk scotch imports amid india uk standoff",
-      "title": "EXCLUSIVE: Pernod takes India to court over bulk Scotch imports amid India-UK standoff",
-      "topic": "tariff",
-      "date": "2026-12-02",
-      "source": "Reuters",
-      "source_tier": "trade",
-      "links": [
-        {
-          "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZzBsaFBoTXhGVlhQNktLYlFKUURhTzRUVUlXa2VNQUdLcWJHUGlDdkE1dHVwMUdua0FoY3Q3dmdsQXo3YmttTlFvOFpYMm94eWx6dmJScTBHUHhPbnpWRHctQ2taSXZaLVFwUmxfRzJzUU1QM0xOLUtsUVd3R0xRZjZlYXlXMmY3dXVsbXNMLTlTSjlOWlNOeVlVM0lxVzY5NEJEVUJTcTFFbENFLTRlR0tkdzNXNkhseVppSQ?oc=5"
         }
       ]
     },
@@ -79,17 +109,17 @@
       ]
     },
     {
-      "id": "a260e834cd314cbe",
-      "event": "china keen to up exports in services",
-      "title": "China keen to up exports in services",
-      "topic": "china",
+      "id": "4e924ce3860c6f6a",
+      "event": "what 2027 holds for container shipping",
+      "title": "What 2027 Holds for Container Shipping",
+      "topic": "shipping",
       "date": "2026-12-01",
-      "source": "China Daily",
-      "source_tier": "local English media",
+      "source": "Czapp",
+      "source_tier": "context",
       "links": [
         {
-          "source": "China Daily",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaEc5Z0d1a3JLemRsS2Faa19MSmV2SXp1RC1RbFNuYVFDbkQ1VVVfZWx3MG9FWUlJRjBUYlg5WDNJZ3BSV2tRSmVtalJ1VU5RMXhpRjIyM1YwODQ4M1ltdkRFeS05REV3OU1EdU1uaXVpellCMGxQVFE1UWQ1NjVrai1tWQ?oc=5"
+          "source": "Czapp",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMWhaNDRBYkx1cU5GLWY3QTk5bTV2bkpMeloxWGZlRk9rbkpkY1lIUk01em1TSkxWcVd3R21tc2NVRkNoS2NwWFE2Qkk3UE05dTRNaUktRlJNZ2prdE9jUnpmM0hYeS1GNEVzQkdkck1aMzF5NHV2WE5ETXZSQ2djVUNxcUk?oc=5"
         }
       ]
     },
@@ -109,17 +139,17 @@
       ]
     },
     {
-      "id": "4e924ce3860c6f6a",
-      "event": "what 2027 holds for container shipping",
-      "title": "What 2027 Holds for Container Shipping",
-      "topic": "shipping",
+      "id": "fcde0e50211a05b8",
+      "event": "china s wuxi apptec opens largest us factory amid looming biotech risks",
+      "title": "China’s WuXi AppTec opens largest US factory amid looming biotech risks",
+      "topic": "china",
       "date": "2026-12-01",
-      "source": "Czapp",
-      "source_tier": "context",
+      "source": "South China Morning Post",
+      "source_tier": "local English media",
       "links": [
         {
-          "source": "Czapp",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMWhaNDRBYkx1cU5GLWY3QTk5bTV2bkpMeloxWGZlRk9rbkpkY1lIUk01em1TSkxWcVd3R21tc2NVRkNoS2NwWFE2Qkk3UE05dTRNaUktRlJNZ2prdE9jUnpmM0hYeS1GNEVzQkdkck1aMzF5NHV2WE5ETXZSQ2djVUNxcUk?oc=5"
+          "source": "South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUTdWdkdNODNzSnhuUWdSNVpiMWV4YjlEVzBWOWswdUtORHM3U0RxY1NzSVJmNXdBc2x1R2NuZ3otd2FtckVLQkpUZ1FQeEVqX2dYNE56Y0ZyLWVDNWt4OHRmWVFoRURiUkY4N0VzbFhRU2dBYWRpYzc2SktSRzNmMXhlVWZDdlltSWExellsOGN0cVUtN25VUFVMc2pUd0ZhQUZqYVJsc213R3VMVFl4Ync5WTdqX053dnE2T3pfdGMzNHNNdzVTUm5ENWVaNC1nTXfSAdIBQVVfeXFMUEFZUjcxTVRIODdXazBQendtMmI0UjJnN0h3a2xJYjRTUndUME5hdTFKQlFzMnk5Z3E1elMyNk5QUmljRllobTBEc0U0dENqOExMSXFqYXg5TWNhNzNSQmNRdThnS240Y3dQUG5KSHN6Z2VFNmdsZUNiTDUtZ2JBT3JRVXNwT1M0MGczTUVGbG1Ha2V1bUI3NWhVQl9iMnVQODFDRFNPYW5Tb0ttcVAyT2phOXFKcUtEc0ZSUk9kb3JYUmszUDU3N3p3Y04tdFFWV3NR?oc=5"
         }
       ]
     },
@@ -154,10 +184,6 @@
         {
           "source": "China Daily",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPckxtd0tEVmljM2JqcFFLNjl6WGx2QjlpWVRIdW5oSzJ0THd6cndOeG9mWEk5VktWWk5NU0Y1WTcxbENfV2FhSmdBdVdjQUN5bG5lS2EtcUVFUklfY0hpWm1pUnppN19jZGV0NUJfcDZKMkZ5X0dPcjEwTUFoUWpiLWhiWDdHaU81STV3LVdHejJOQzZOc2F6YzR1U3ViYjVMb0Rld3duTXVzVVlmZjR4ajA3QVprQQ?oc=5"
-        },
-        {
-          "source": "Global Times",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nRjgybDhPaE5OVVlqcXZhRkItdWo4enpaeUdoNXFkcktURkQ5bHFUakdOb2dfdmc3RHRUMG1ZUWNxaDc5ZTJqMHkxX01yMWJIOEpTREJwRWdIQkF5bmZMTVZB?oc=5"
         }
       ]
     },
@@ -177,21 +203,6 @@
       ]
     },
     {
-      "id": "d55f1e3aa08eda8d",
-      "event": "china s factory activity remains in contraction",
-      "title": "China’s Factory Activity Remains in Contraction",
-      "topic": "china",
-      "date": "2026-11-30",
-      "source": "Caixin Global",
-      "source_tier": "local English media",
-      "links": [
-        {
-          "source": "Caixin Global",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOTdndWlqWEJ3THVMRVQyMkRMYnlKdVhURThqX21Db01XMk43dzNnMDBORVY5RTRrOUdZb3VuSUZIdWZrWmotXzNBbkFTUTVZbFZNemlqbkdzSm9FZ3AwSmI5WGJIanNRR2tCWXJkSEFyZTZYRXltZXA4akhTNUdvOVZjWFBZT0Q4c3Y4RWZvOElaODBYaXhxMkFBZHl0QmJwb2FB?oc=5"
-        }
-      ]
-    },
-    {
       "id": "7ead65d941634d68",
       "event": "machinery firms see limited tariff hit",
       "title": "Machinery firms see limited tariff hit",
@@ -203,21 +214,6 @@
         {
           "source": "Taipei Times",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RTkFfclBWUkY0blJTME5WVFBqU3d3YzB4MjUxc1pqclFhV3lqeFViQTZpSnlCbWdXZERSaERsc1BsZmJjM3RuX3lCazVKZVV6OXVQX1NTdnpIc0JnUjJuVTBHVy1zS2owcGhjZnFjZkYxNzQxaXc?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "15a05044e6ebc308",
-      "event": "1 billing code 3390 f4 office of the united states trade representative docket nos ustr 2026 0741",
-      "title": "1 Billing Code 3390-F4 OFFICE OF THE UNITED STATES TRADE REPRESENTATIVE Docket Nos. USTR–2026–0741",
-      "topic": "tariff",
-      "date": "2026-11-25",
-      "source": "United States Trade Representative (.gov)",
-      "source_tier": "context",
-      "links": [
-        {
-          "source": "United States Trade Representative (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVkhUTzhUMGx4OW5RMFZWdXFTbG04Uno5V0NSdWNld0UzVGxWRzZoN1huQzE1OUlXTXR0T2dPQjJleHpzajVkVUxnY0VlR3VuT3kxNFhEUUpaWXVvZmg5ZWpkUWFkOTcxTkJNQkVvdi1tOEhxdFNLOUZJdllla2JDbk5vWHM?oc=5"
         }
       ]
     },
@@ -237,17 +233,32 @@
       ]
     },
     {
-      "id": "8c9925b0b0bf6706",
-      "event": "export orders increase to record high",
-      "title": "Export orders increase to record high",
-      "topic": "taiwan",
-      "date": "2026-11-21",
-      "source": "Taipei Times",
-      "source_tier": "local English media",
+      "id": "15a05044e6ebc308",
+      "event": "1 billing code 3390 f4 office of the united states trade representative docket nos ustr 2026 0741",
+      "title": "1 Billing Code 3390-F4 OFFICE OF THE UNITED STATES TRADE REPRESENTATIVE Docket Nos. USTR–2026–0741",
+      "topic": "tariff",
+      "date": "2026-11-25",
+      "source": "United States Trade Representative (.gov)",
+      "source_tier": "context",
       "links": [
         {
-          "source": "Taipei Times",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxV0lZNXEzbmtBNFEtbWctaXhtZ2R6dElQUm9ldi1iMnVFMjZHSUQtQlZqaTVlZEVxcUhnVjVVWlhad2xqOTZiMHpxUS1Sdk1OLWxqa05rOW9MNmNEbmwxd3FHSGZlVVFXRjBScGV1d2ZsNTJGNnc?oc=5"
+          "source": "United States Trade Representative (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVkhUTzhUMGx4OW5RMFZWdXFTbG04Uno5V0NSdWNld0UzVGxWRzZoN1huQzE1OUlXTXR0T2dPQjJleHpzajVkVUxnY0VlR3VuT3kxNFhEUUpaWXVvZmg5ZWpkUWFkOTcxTkJNQkVvdi1tOEhxdFNLOUZJdllla2JDbk5vWHM?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "45ba4ead2f2b17c6",
+      "event": "vietnam signs free trade deal with four european nations",
+      "title": "Vietnam signs free trade deal with four European nations",
+      "topic": "tariff",
+      "date": "2026-10-18",
+      "source": "France 24",
+      "source_tier": "context",
+      "links": [
+        {
+          "source": "France 24",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTG40X2l0SHdSaUVEczFoLU1SZWtzUHBvOE5yaW43UkRIWlRDOHE4ZnowbzZjV0s0a0R5WmxrdC1hWnRGcER2b3A1NUJZVUJPcGRhZkQzd2w2M0p1dlpsSElyUDREdVVlZlVib1drWlZpMWJzN0hydW16cHl1VWxwNm5aMXZCeU1nVG1hOVFNYmk3bmtnZmJoTlZnSUZ2Y2YwOC1sY0hR?oc=5"
         }
       ]
     }
