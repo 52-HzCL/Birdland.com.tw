@@ -1,8 +1,68 @@
 {
   "version": 1,
-  "edition": "04 Dec 2026, 01:53 UTC",
+  "edition": "05 Dec 2026, 08:54 UTC",
   "news_status": "current",
   "stories": [
+    {
+      "id": "18f0f01158aa94d0",
+      "event": "economic watch factory built buildings gain traction in china",
+      "title": "Economic Watch: Factory-built buildings gain traction in China",
+      "topic": "china",
+      "date": "2026-12-04",
+      "source": "Xinhua",
+      "source_tier": "local English media",
+      "links": [
+        {
+          "source": "Xinhua",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mOEZ1LXdsY0N4dzRDYnJ3SExKaW5KZVV0UnY5OHgwMEcyYVNCWTh5OWxVOHMxVHN5MG1za3VuZVBXekJldndwYlQ1ZWhRTmwwQXFZZ0hLbndUOVlPVC1Bb1hRSXNtT1BnQUJlNG5Kd1lKNWNnSEdVZEhVbms?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "3dc8c13ac6063f2b",
+      "event": "what kim s trip to a chinese dairy factory reveals about his economic priorities",
+      "title": "What Kim’s trip to a Chinese dairy factory reveals about his economic priorities",
+      "topic": "china",
+      "date": "2026-12-04",
+      "source": "South China Morning Post",
+      "source_tier": "local English media",
+      "links": [
+        {
+          "source": "South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMmJ4dnRSUEplSXlWLUhtMUZlajBwejgzWjVCYzJfaGxPZzZ3ZVJxUlJqSVQ4M3B4UmRZUjlFUGFKeklBWHZ2YkJRM2hjYWhHbXlJamFSWkI5bmt0UlM5S040dEpsV1J0aGhNbzl3QnFBWEtIVzFXN0szbnplVkVGZ3dkUU9vaFNQMG1xd0FxQTQybzFOSkZnaTlsbGtNTTNqV1VpQms0aUlramFFVVhjTFhxLVdkV2JJLUtfTTYxdnFVZkRQdFJtdWVpMVrSAcwBQVVfeXFMUDVHdXFaSm42ZV8wTG9mdlNaMlB1amI3dkNYTGtOblpTOHgwcXRmYmZJdDc3MF9WQzZqdS0yRUlibTFwQkVNM1lBMk04MXVRQzJXOENXdWFXQmlwYm5lZVVzcWlEWUlMdHhYYVNYREN0eGVaUFBMWGlrY0ZNRE1Mc3RmaEJMWjFmOXRVaFZJX0UySmc4a0habWFDV2EzUUtrR2VPdm9OTkxDVHVMTEJfOGgtbmxyQXpib2h6MzlsbTc5SXdYc1JBemJzNXd5?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2123257fafba467b",
+      "event": "weekly ocean freight market update 4 december 2026",
+      "title": "Weekly ocean freight market update: 4 December 2026",
+      "topic": "shipping",
+      "date": "2026-12-04",
+      "source": "Xeneta",
+      "source_tier": "context",
+      "links": [
+        {
+          "source": "Xeneta",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kaFo5T3ZjWGhsY1BidHo5blYyNmRXOEtqbkhpYUZXOTlvbGp4OXB1b280UEpGVkozOUw5d2ZwX1RiMlByOHRnVDRDLW1ucU56a3MzaU0xdkM3QldaVkRfRVk3Zzh4ZFhFUE8zUUJDTEpPdHBu?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "5163cec0e770654d",
+      "event": "news ocean freight reliability on major east west trades worsens",
+      "title": "News Ocean freight reliability on major east-west trades worsens",
+      "topic": "shipping",
+      "date": "2026-12-04",
+      "source": "The Loadstar",
+      "source_tier": "context",
+      "links": [
+        {
+          "source": "The Loadstar",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSmd6Z0k1bkdRdENxdWo5RDRpNVBQMEQ5UmU1UzRTUi1VR0poQXpFdld0SGNScUR0T21Mdml4RWw5U1otYWpYTEc1b2xSYUowQjU4T3J3WHRTeXBLYlJMakctNzdsS2o0b2xaOHY1SVhrZV9ZMG9TbUQwV0JSU1c2NjZES2RBVkZKNTNCRg?oc=5"
+        }
+      ]
+    },
     {
       "id": "12e586d5a0e71c21",
       "event": "nan ya plastics applies polymer technology to medical products",
@@ -15,6 +75,21 @@
         {
           "source": "Taiwan News",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDWXlBZzY0eS1jcllyLU9xRzVZVDlsNjlyUDZINjRvVGNiWW13eVBGanhta054U3VmRmZBZ3kwS1g1M0FfNVBVSEZyT3pNNjVuWnFHUFJFQXQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "22339f6158bfbeea",
+      "event": "small county in hunan emerges as motor manufacturing hub",
+      "title": "Small county in Hunan emerges as motor manufacturing hub",
+      "topic": "china",
+      "date": "2026-12-03",
+      "source": "China Daily",
+      "source_tier": "local English media",
+      "links": [
+        {
+          "source": "China Daily",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcmZOYjYwVjZMNEJOOEJ4SHFWRXVWczBpZWVnMVdiYUVsdEJrTXZ2eFkxdUFDeENXbjE0S0FJUVRwRFBycllHenJCVHRBOUx5RFJxemlVNGlWbUE4NVBMLXI4dkpIRERqeGwtdmVLNGcxSmtYcE9qeUUtb0d2TzluQQ?oc=5"
         }
       ]
     },
@@ -49,17 +124,17 @@
       ]
     },
     {
-      "id": "ad0242389c03c8ca",
-      "event": "vietnam s industrial production up around 13 pct in 11 months",
-      "title": "Vietnam's industrial production up around 13 pct in 11 months",
+      "id": "6352b35ff99dbc39",
+      "event": "beijing sets up soe for speciality chemicals to tackle tech chokepoints",
+      "title": "Beijing sets up SOE for speciality chemicals to tackle tech chokepoints",
       "topic": "china",
-      "date": "2026-12-02",
-      "source": "Xinhua",
+      "date": "2026-12-03",
+      "source": "South China Morning Post",
       "source_tier": "local English media",
       "links": [
         {
-          "source": "Xinhua",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWVpiZWx6aDhsbWZhRkE0WE5fY3hMdjh5MTFKc2tsTzE0bFVuSW92Z1p3SlFNOWxSSjZzT0E3UmtEaFhfdDhjLVYybzcwT0h1TDQxMk50dFc4UVNmaWRuX2p3N3lpM0hRRkRKZVFxd1VSLUZLTjZzZkU5VkZDUjI4eW9yYUJ3VmlrQTRFTQ?oc=5"
+          "source": "South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPd0tzUm9tV05GX1FZV2VVSHBFekRtSjdaaDZDZzg4ZUtGWGNraGxpUVk5THFyYmxUTndlT2dvQXBRNWJTMERDY3BpSmFCcVZya2Y2bmJJX3d1aUxWSUY2Und0emtJUFptRDVmSnI0QTR6UTZ3bTlsNTNKYkVqVXJaZ3Y3eUZnM1pyOWYtQWNrYWZ6Y3Rfc29EUWhVN2treFYyLVFtWXdWSUZ1RVRmZk1tMkdkNlkzWXV0WkhHVUxCOVpmaUVNRmJr0gHHAUFVX3lxTE51MHRxSks5WTFuOWhFUHBUQ0V0b2hZVnlubmlMVHZBQzVGdDYwS1NueEtKUXBMNE9hMTJTRlMyVXR4dEoxUFhPZUQ2TnVvbU9LYUIzUGN0ZFo2bmJrRXdMazdUcTBocnR0NHRKQmxreWlLMWttaEotTVpvWlZIbHo2Y0g0VWFqbUZTQzRSUTY0TWRyelVqQnhuSFJIU1NlRTVhaEwyd3dfeTRqX2loQVRWNHpLa3lHV3M0SDdkTXFxeWpmNDBjTTQ?oc=5"
         }
       ]
     },
@@ -94,6 +169,21 @@
       ]
     },
     {
+      "id": "ad0242389c03c8ca",
+      "event": "vietnam s industrial production up around 13 pct in 11 months",
+      "title": "Vietnam's industrial production up around 13 pct in 11 months",
+      "topic": "china",
+      "date": "2026-12-02",
+      "source": "Xinhua",
+      "source_tier": "local English media",
+      "links": [
+        {
+          "source": "Xinhua",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWVpiZWx6aDhsbWZhRkE0WE5fY3hMdjh5MTFKc2tsTzE0bFVuSW92Z1p3SlFNOWxSSjZzT0E3UmtEaFhfdDhjLVYybzcwT0h1TDQxMk50dFc4UVNmaWRuX2p3N3lpM0hRRkRKZVFxd1VSLUZLTjZzZkU5VkZDUjI4eW9yYUJ3VmlrQTRFTQ?oc=5"
+        }
+      ]
+    },
+    {
       "id": "967d9573a53053a4",
       "event": "rate of manufacturing growth slows",
       "title": "Rate of manufacturing growth slows",
@@ -109,96 +199,32 @@
       ]
     },
     {
-      "id": "4e924ce3860c6f6a",
-      "event": "what 2027 holds for container shipping",
-      "title": "What 2027 Holds for Container Shipping",
-      "topic": "shipping",
+      "id": "6c444df2c33fd69e",
+      "event": "exclusive brazil eyes solo trade deal with canada breaking with mercosur sources say",
+      "title": "EXCLUSIVE: Brazil eyes solo trade deal with Canada, breaking with Mercosur, sources say",
+      "topic": "tariff",
       "date": "2026-12-01",
-      "source": "Czapp",
-      "source_tier": "context",
-      "links": [
-        {
-          "source": "Czapp",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMWhaNDRBYkx1cU5GLWY3QTk5bTV2bkpMeloxWGZlRk9rbkpkY1lIUk01em1TSkxWcVd3R21tc2NVRkNoS2NwWFE2Qkk3UE05dTRNaUktRlJNZ2prdE9jUnpmM0hYeS1GNEVzQkdkck1aMzF5NHV2WE5ETXZSQ2djVUNxcUk?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "02f4e1515874b779",
-      "event": "china-pmi-2026-12",
-      "title": "Manufacturing extends expansion streak",
-      "topic": "china",
-      "date": "2026-12-01",
-      "source": "China Daily",
-      "source_tier": "local English media",
-      "links": [
-        {
-          "source": "China Daily",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hOEhvMjVIWmFPcEFaZ1hsUUowMFc4anFxZVVpNzJsZFhDX0tVQ3dwam13bXhfa3pFMHZLMkZCamlMRUVHdmtCRG1QZndGQkU0TmVaYTNBOG1XNk1NNm03T0tXaFBpc0FObktOY0ZXOVRnNXZjRUNRWm9GZWhidw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "fcde0e50211a05b8",
-      "event": "china s wuxi apptec opens largest us factory amid looming biotech risks",
-      "title": "China’s WuXi AppTec opens largest US factory amid looming biotech risks",
-      "topic": "china",
-      "date": "2026-12-01",
-      "source": "South China Morning Post",
-      "source_tier": "local English media",
-      "links": [
-        {
-          "source": "South China Morning Post",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUTdWdkdNODNzSnhuUWdSNVpiMWV4YjlEVzBWOWswdUtORHM3U0RxY1NzSVJmNXdBc2x1R2NuZ3otd2FtckVLQkpUZ1FQeEVqX2dYNE56Y0ZyLWVDNWt4OHRmWVFoRURiUkY4N0VzbFhRU2dBYWRpYzc2SktSRzNmMXhlVWZDdlltSWExellsOGN0cVUtN25VUFVMc2pUd0ZhQUZqYVJsc213R3VMVFl4Ync5WTdqX053dnE2T3pfdGMzNHNNdzVTUm5ENWVaNC1nTXfSAdIBQVVfeXFMUEFZUjcxTVRIODdXazBQendtMmI0UjJnN0h3a2xJYjRTUndUME5hdTFKQlFzMnk5Z3E1elMyNk5QUmljRllobTBEc0U0dENqOExMSXFqYXg5TWNhNzNSQmNRdThnS240Y3dQUG5KSHN6Z2VFNmdsZUNiTDUtZ2JBT3JRVXNwT1M0MGczTUVGbG1Ha2V1bUI3NWhVQl9iMnVQODFDRFNPYW5Tb0ttcVAyT2phOXFKcUtEc0ZSUk9kb3JYUmszUDU3N3p3Y04tdFFWV3NR?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "244e640cba97f8f5",
-      "event": "hormuz crisis pushes container shipping spot rates up 300 to us west coast",
-      "title": "Hormuz crisis pushes container shipping spot rates up 300% to US West Coast",
-      "topic": "shipping",
-      "date": "2026-11-30",
-      "source": "FreightWaves",
+      "source": "Reuters",
       "source_tier": "trade",
       "links": [
         {
-          "source": "FreightWaves",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOXlzWmNTNWc5ek04RUg1UncxSGRTa3B0Qmg5QkVNR2IxQl9NQ3hQT1FYNFlOendtVzJHZDkxUWZTbFRIcmZGWG92cV8tN3VyOW1vallCcXM0SllZbU0zTUFJb0ZPQXlMNEs2YkVHTEU1alFWejZqdlk1T1JGanZGemRZX0RMZXdwdFg1eEstVWt1MG9yc0N1Q1BCbE8tdnBQWWdwbnJTZG5jSlM0?oc=5"
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYVh2MTk2Q3lkMzdibTlabDl5al9HVm84b2NTaU9XRUJpTldtdDF6Q0REeEhwckJsaWZxUmxRcXNFYlR2WlNoR3Z2SGNMMEg4eXRBQURqVDhVX2hwa2x1NkQ2NUwxdE13WlBlTk5pQkc3bXlzYmYxU3BlRGtiUWlGdkhhc05odmx2cVNVZFhYRkVtSUNfM0RVWXpCZU9sN1pVZVpwMld4eHRna00zNS1BVkYxYkQ5UndIaGRSUEVaNldETUFUbVFEc1VR?oc=5"
         }
       ]
     },
     {
-      "id": "3bbd0e503cfacaee",
-      "event": "china-pmi-2026-11",
-      "title": "China's manufacturing PMI edges up in Nov",
-      "topic": "china",
-      "date": "2026-11-30",
-      "source": "China Daily Global Edition",
-      "source_tier": "local English media",
+      "id": "469d8f2d7b69d47f",
+      "event": "iran war anxiety sends global container shipping rates soaring",
+      "title": "Iran War Anxiety Sends Global Container Shipping Rates Soaring",
+      "topic": "shipping",
+      "date": "2026-12-01",
+      "source": "EnergyNow.com",
+      "source_tier": "context",
       "links": [
         {
-          "source": "China Daily Global Edition",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa0JZUGxFb3V4cFFnMDVtZEdXLUpLMWp6YjhiZklwLWo1Xzd3VlVibHNXckZka2tqbnROZ3p3bk1RR3doMVVQektQSGVkalZPTXBoc29XU215UFVSZWo5RTEyRXpJai15bFBsNGsyb2tweV9CRVU1ckItT3VsU3ZWOExR?oc=5"
-        },
-        {
-          "source": "China Daily",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPckxtd0tEVmljM2JqcFFLNjl6WGx2QjlpWVRIdW5oSzJ0THd6cndOeG9mWEk5VktWWk5NU0Y1WTcxbENfV2FhSmdBdVdjQUN5bG5lS2EtcUVFUklfY0hpWm1pUnppN19jZGV0NUJfcDZKMkZ5X0dPcjEwTUFoUWpiLWhiWDdHaU81STV3LVdHejJOQzZOc2F6YzR1U3ViYjVMb0Rld3duTXVzVVlmZjR4ajA3QVprQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "4e3c59ae96a7601d",
-      "event": "factory activity rides on resilient high tech sector",
-      "title": "Factory activity rides on resilient high-tech sector",
-      "topic": "china",
-      "date": "2026-11-30",
-      "source": "China Daily",
-      "source_tier": "local English media",
-      "links": [
-        {
-          "source": "China Daily",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jZkYxNDloV0VkS1VJTTFsQ21CS2xzYWZLaHNMamMtSmFLTUlJWi1YTXJORWpTZGZVWVljSWFLVC1BZ0NSQm1GdTRabmI0WUlaVkx0aTgxQ3VVbkxNMFFGQkV2WldKVTJ5aWItOE15SHZyOVMyMUtKeWdDcngwZw?oc=5"
+          "source": "EnergyNow.com",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdmtCcm5uQXIxNTktbnI1QW55LWtqTjJvODRGWVJUUS04aW1TNWVhS1FpNVNicW5vWHhxWm1pU0FVYmZQRnNNNXRULUlRTHdQQ2gtaThhS19TVUZwdmZ0WG52SUlDUmRBellYVG96ckZ3WjVNSHp4WGNKV1ZidVA0U0JiS1ZON3VZaFA3UWJpMVJxNFllMElwSQ?oc=5"
         }
       ]
     },
@@ -218,6 +244,21 @@
       ]
     },
     {
+      "id": "127698a2274b1dcb",
+      "event": "ustr makes determinations and proposes actions in 14 section 301 investigations relating to structural excess capacity and production in manufacturing sectors",
+      "title": "USTR Makes Determinations and Proposes Actions in 14 Section 301 Investigations Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "topic": "tariff",
+      "date": "2026-11-25",
+      "source": "United States Trade Representative (.gov)",
+      "source_tier": "context",
+      "links": [
+        {
+          "source": "United States Trade Representative (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOTkEyNURkNHpLUUVMYUd2cTc3bm5oTXByZWxhaVhBZXVoSTRkRlBMbk53Vk85MHNRVlJxNWNSM1dPYWd4YmlSWVRlWG9oS3JCUHVCWkVieXNJalZHMlNaWTIxZkZZX2Y1RGpGOEpGLXJnekxMRzQ0aGFaNGdaN091M3dodUllUlczbzZPNFdjdnF3UV91UlowS0l2WFZfQlNqMDEySl9wUm9PYUVVcHowdjFBQURfVE5rQlFoX2l4RXgzNDk5NjUtQmdWV01ldzdSc19GUHVMZHZqeU1hTWMwNFdIVXQzNXBEYnowd0V4X2puaFBhVDBld18yc2FiZkZSaU1OQnMwdw?oc=5"
+        }
+      ]
+    },
+    {
       "id": "d05d85847e40b993",
       "event": "trump set to add new sweeping tariffs undeterred by midterms defeat",
       "title": "Trump set to add new sweeping tariffs, undeterred by midterms defeat",
@@ -229,36 +270,6 @@
         {
           "source": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNklFaE54bEV6OGdKT29ScUxHUlZwRDNyREJ0MzBSZzZGdnptTkVxaXNHeWx2WjFWYVMzMzdMeU92dC1PVmYyZ1BTT3lCTWVRVnJ5ODFEb0NXYWpDd1ZQUlg4bkZ5QVAyck9KQUhMbldjY2FqMmtsZGs3MTFUY0xLZm9wMWRRTFAyS3VvZUZ6Wnk0VzlxTjR3VS1GSkJ1S3VCU2xmZ09FX1E5dUVjTUhfR21wMG1pcktxdGc?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "15a05044e6ebc308",
-      "event": "1 billing code 3390 f4 office of the united states trade representative docket nos ustr 2026 0741",
-      "title": "1 Billing Code 3390-F4 OFFICE OF THE UNITED STATES TRADE REPRESENTATIVE Docket Nos. USTR–2026–0741",
-      "topic": "tariff",
-      "date": "2026-11-25",
-      "source": "United States Trade Representative (.gov)",
-      "source_tier": "context",
-      "links": [
-        {
-          "source": "United States Trade Representative (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVkhUTzhUMGx4OW5RMFZWdXFTbG04Uno5V0NSdWNld0UzVGxWRzZoN1huQzE1OUlXTXR0T2dPQjJleHpzajVkVUxnY0VlR3VuT3kxNFhEUUpaWXVvZmg5ZWpkUWFkOTcxTkJNQkVvdi1tOEhxdFNLOUZJdllla2JDbk5vWHM?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "45ba4ead2f2b17c6",
-      "event": "vietnam signs free trade deal with four european nations",
-      "title": "Vietnam signs free trade deal with four European nations",
-      "topic": "tariff",
-      "date": "2026-10-18",
-      "source": "France 24",
-      "source_tier": "context",
-      "links": [
-        {
-          "source": "France 24",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTG40X2l0SHdSaUVEczFoLU1SZWtzUHBvOE5yaW43UkRIWlRDOHE4ZnowbzZjV0s0a0R5WmxrdC1hWnRGcER2b3A1NUJZVUJPcGRhZkQzd2w2M0p1dlpsSElyUDREdVVlZlVib1drWlZpMWJzN0hydW16cHl1VWxwNm5aMXZCeU1nVG1hOVFNYmk3bmtnZmJoTlZnSUZ2Y2YwOC1sY0hR?oc=5"
         }
       ]
     }

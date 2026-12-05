@@ -1,10 +1,10 @@
 {
   "schema": 2,
   "edition": "2026-Q4",
-  "generated": "2026-12-04T01:53:35Z",
+  "generated": "2026-12-05T08:54:24Z",
   "shard_state": {
-    "cursor": 25,
-    "completed_pct": 30,
+    "cursor": 26,
+    "completed_pct": 31,
     "quarter": "2026-Q4"
   },
   "sources": {
@@ -1426,22 +1426,90 @@
       "src": "comtrade",
       "cells": {
         "820110": {
-          "stale": true
+          "basis": "kg",
+          "uv_change_pct": -99.9,
+          "vol_change_pct": 79597.5,
+          "share_tw": null,
+          "share_tw_prev": null,
+          "share_cn": 27,
+          "share_cn_prev": 27,
+          "stale": true,
+          "band": null
         },
         "820130": {
-          "stale": true
+          "basis": "kg",
+          "uv_change_pct": -99.9,
+          "vol_change_pct": 177189.5,
+          "share_tw": null,
+          "share_tw_prev": null,
+          "share_cn": 51,
+          "share_cn_prev": 52,
+          "stale": true,
+          "band": {
+            "market": "upper",
+            "tw": null,
+            "moved": null,
+            "to_next_pct": 0
+          }
         },
         "820150": {
-          "stale": true
+          "basis": "kg",
+          "uv_change_pct": -10.6,
+          "vol_change_pct": -2.4,
+          "share_tw": 16,
+          "share_tw_prev": 14,
+          "share_cn": 43,
+          "share_cn_prev": 29,
+          "stale": false,
+          "band": {
+            "market": "mid",
+            "tw": "lower",
+            "moved": "down",
+            "to_next_pct": 0
+          }
         },
         "820160": {
-          "stale": true
+          "basis": "kg",
+          "uv_change_pct": -95.6,
+          "vol_change_pct": 2634.3,
+          "share_tw": 2,
+          "share_tw_prev": 14,
+          "share_cn": 28,
+          "share_cn_prev": 35,
+          "stale": true,
+          "band": {
+            "market": "mid",
+            "tw": null,
+            "moved": null,
+            "to_next_pct": 0
+          }
         },
         "820210": {
-          "stale": true
+          "basis": "kg",
+          "uv_change_pct": -99.2,
+          "vol_change_pct": 11926.5,
+          "share_tw": 0,
+          "share_tw_prev": 0,
+          "share_cn": 62,
+          "share_cn_prev": 49,
+          "stale": true,
+          "band": {
+            "market": "lower",
+            "tw": null,
+            "moved": null,
+            "to_next_pct": 0
+          }
         },
         "821300": {
-          "stale": true
+          "basis": "kg",
+          "uv_change_pct": null,
+          "vol_change_pct": null,
+          "share_tw": 0,
+          "share_tw_prev": 0,
+          "share_cn": 91,
+          "share_cn_prev": 88,
+          "stale": true,
+          "band": null
         }
       }
     },
