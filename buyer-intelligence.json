@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "edition": "06 Dec 2026, 08:40 UTC",
+  "edition": "07 Dec 2026, 09:38 UTC",
   "news_status": "current",
   "stories": [
     {
@@ -15,6 +15,21 @@
         {
           "source": "Xinhua",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IZXh3MjVGOHlHd2h0WU1PaVAzZEl5WkQzRWY4XzFXa1d2Ni15dURwREliLVpqMTA3ZnVEUG9LX1l4U2xvMzljSlprbXlCQmJkdnpZclFac1RHc2c3VjVKNkE3MXMzOWhETC1fV2VRbllaSFktTUwwYllCNWw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "9aac4a3c595bb188",
+      "event": "no rain no ships can sail signs of sharp freight rate hikes amid panama canal drought",
+      "title": "No Rain, No Ships Can Sail... Signs of Sharp Freight Rate Hikes Amid Panama Canal Drought",
+      "topic": "shipping",
+      "date": "2026-12-06",
+      "source": "매일경제",
+      "source_tier": "context",
+      "links": [
+        {
+          "source": "매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpekpqSFd3ODBJR1JpNTNERnZzNXQ0dGtHQjNlb0lBU2R0bklubnNiV0ZiTEVlSFRZcjFreGVvVmRWMmdTWnRqeDBQS0tRRUF6WkFJ?oc=5"
         }
       ]
     },
@@ -34,17 +49,17 @@
       ]
     },
     {
-      "id": "9aac4a3c595bb188",
-      "event": "no rain no ships can sail signs of sharp freight rate hikes amid panama canal drought",
-      "title": "No Rain, No Ships Can Sail... Signs of Sharp Freight Rate Hikes Amid Panama Canal Drought",
+      "id": "8263da2c130319cb",
+      "event": "iran war anxiety sends global container shipping rates soaring",
+      "title": "Iran War Anxiety Sends Global Container Shipping Rates Soaring",
       "topic": "shipping",
-      "date": "2026-12-06",
-      "source": "매일경제",
+      "date": "2026-12-05",
+      "source": "EnergyNow.com",
       "source_tier": "context",
       "links": [
         {
-          "source": "매일경제",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpekpqSFd3ODBJR1JpNTNERnZzNXQ0dGtHQjNlb0lBU2R0bklubnNiV0ZiTEVlSFRZcjFreGVvVmRWMmdTWnRqeDBQS0tRRUF6WkFJ?oc=5"
+          "source": "EnergyNow.com",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdmtCcm5uQXIxNTktbnI1QW55LWtqTjJvODRGWVJUUS04aW1TNWVhS1FpNVNicW5vWHhxWm1pU0FVYmZQRnNNNXRULUlRTHdQQ2gtaThhS19TVUZwdmZ0WG52SUlDUmRBellYVG96ckZ3WjVNSHp4WGNKV1ZidVA0U0JiS1ZON3VZaFA3UWJpMVJxNFllMElwSQ?oc=5"
         }
       ]
     },
@@ -75,6 +90,21 @@
         {
           "source": "South China Morning Post",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMmJ4dnRSUEplSXlWLUhtMUZlajBwejgzWjVCYzJfaGxPZzZ3ZVJxUlJqSVQ4M3B4UmRZUjlFUGFKeklBWHZ2YkJRM2hjYWhHbXlJamFSWkI5bmt0UlM5S040dEpsV1J0aGhNbzl3QnFBWEtIVzFXN0szbnplVkVGZ3dkUU9vaFNQMG1xd0FxQTQybzFOSkZnaTlsbGtNTTNqV1VpQms0aUlramFFVVhjTFhxLVdkV2JJLUtfTTYxdnFVZkRQdFJtdWVpMVrSAcwBQVVfeXFMUDVHdXFaSm42ZV8wTG9mdlNaMlB1amI3dkNYTGtOblpTOHgwcXRmYmZJdDc3MF9WQzZqdS0yRUlibTFwQkVNM1lBMk04MXVRQzJXOENXdWFXQmlwYm5lZVVzcWlEWUlMdHhYYVNYREN0eGVaUFBMWGlrY0ZNRE1Mc3RmaEJMWjFmOXRVaFZJX0UySmc4a0habWFDV2EzUUtrR2VPdm9OTkxDVHVMTEJfOGgtbmxyQXpib2h6MzlsbTc5SXdYc1JBemJzNXd5?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "02548937c562b4bd",
+      "event": "xeneta shipping index xsi c global container price index xeneta shipping index xsi c",
+      "title": "Xeneta Shipping Index (XSI-C) | Global Container Price Index - Xeneta Shipping Index (XSI-C)",
+      "topic": "shipping",
+      "date": "2026-12-04",
+      "source": "Xeneta Shipping Index (XSI-C)",
+      "source_tier": "context",
+      "links": [
+        {
+          "source": "Xeneta Shipping Index (XSI-C)",
+          "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9sRTVBLXdyckhNX3ZyVGJYLXJSa3V0YzVEUTJ0XzRGdnN6aTZwOFZ6NlhvandaMkFkWDdiQ2p5aw?oc=5"
         }
       ]
     },
@@ -134,7 +164,7 @@
       "links": [
         {
           "source": "China Daily",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcmZOYjYwVjZMNEJOOEJ4SHFWRXVWczBpZWVnMVdiYUVsdEJrTXZ2eFkxdUFDeENXbjE0S0FJUVRwRFBycllHenJCVHRBOUx5RFJxemlVNGlWbUE4NVBMLXI4dkpIRERqeGwtdmVLNGcxSmtYcE9qeUUtb0d2TzluQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1aSF9Rb3p2UVZRbHRLUXZRSHhhY25HZDRYaGpGQ08tc0J1MDl5WExheVJTak40dHVyTFMyS3ZQYmtOY0pqTmY3UW5kSTFuQlJ6OV8zS3p0cUVIVWhqOXJDTTV0dFRzRFJxRVd2M0ZTblBuMy1TYVNsclpSd3RVdw?oc=5"
         }
       ]
     },
@@ -165,36 +195,6 @@
         {
           "source": "South China Morning Post",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPajJhWm9OMjhJb2dobVhBdWktbUprWGN5cnRsWkpoVGlGUHFFbnQ3MW9OQVp5a0hYc2xsU2lrNDdnV0hnekQ5NXpXZkZJSzFONXktTW1PMmpGSWtRVDlHeXVydURjUVEyVHhXNFI0SmVLSm1jd2N6UWtsYzV6bE4xM2tRdFNyc2poN1l1VHVYZDBCZGdRTDFTalozRWdWZFNuN2Z2ZjNRd0ZCVHhaNEpEcmlVNkdBMmEydGs2QmZZV2ptUFctZVVwUmVFMVNmcS12Sk41SdIB1AFBVV95cUxQZmw0dC12cGVwRTRENGlRckt3VHJoamozbWE4Z0xmY0xGaUcwZ3ZZd3FPR0lPNkF5SzI1YlRFcWFzeGxEbk02aDhCajlxUFR0QXdQMUd3TnJ2RHFHLTlyZkttNC0wa0puZVFhc09FQ2VmNHVqcGUtS0FicHpqQTlKUjFjT1dON1B2b0ZSbWMyTjhXbnpvX1BpcnZNRzZET1JwNEd1ZzY2VDBPWFJFVkhtZmFuLUxWbTJUc2dvRkZuMFVTRVZOUFhWaEp1OUhnS2JaQUVuLQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "6352b35ff99dbc39",
-      "event": "beijing sets up soe for speciality chemicals to tackle tech chokepoints",
-      "title": "Beijing sets up SOE for speciality chemicals to tackle tech chokepoints",
-      "topic": "china",
-      "date": "2026-12-03",
-      "source": "South China Morning Post",
-      "source_tier": "local English media",
-      "links": [
-        {
-          "source": "South China Morning Post",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPd0tzUm9tV05GX1FZV2VVSHBFekRtSjdaaDZDZzg4ZUtGWGNraGxpUVk5THFyYmxUTndlT2dvQXBRNWJTMERDY3BpSmFCcVZya2Y2bmJJX3d1aUxWSUY2Und0emtJUFptRDVmSnI0QTR6UTZ3bTlsNTNKYkVqVXJaZ3Y3eUZnM1pyOWYtQWNrYWZ6Y3Rfc29EUWhVN2treFYyLVFtWXdWSUZ1RVRmZk1tMkdkNlkzWXV0WkhHVUxCOVpmaUVNRmJr0gHHAUFVX3lxTE51MHRxSks5WTFuOWhFUHBUQ0V0b2hZVnlubmlMVHZBQzVGdDYwS1NueEtKUXBMNE9hMTJTRlMyVXR4dEoxUFhPZUQ2TnVvbU9LYUIzUGN0ZFo2bmJrRXdMazdUcTBocnR0NHRKQmxreWlLMWttaEotTVpvWlZIbHo2Y0g0VWFqbUZTQzRSUTY0TWRyelVqQnhuSFJIU1NlRTVhaEwyd3dfeTRqX2loQVRWNHpLa3lHV3M0SDdkTXFxeWpmNDBjTTQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "73e59bb9f1ef0c0a",
-      "event": "container shipping faces capacity and freight rate uncertainty ahead of 2027",
-      "title": "Container shipping faces capacity and freight rate uncertainty ahead of 2027",
-      "topic": "shipping",
-      "date": "2026-12-02",
-      "source": "FreshPlaza",
-      "source_tier": "context",
-      "links": [
-        {
-          "source": "FreshPlaza",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObk1naGdFemlKMGV4RXhzaGt6Qnp3bnhZeHZoSDg3dGROQmVNbm1oajZicFlQdDJRbTd5WmRBU0NFekRxY0RtaFZsUVh1eEtxT3NLVTJfZWxZOEp3RXN4VFVKZHBYeWxpLW0zSmlHSzFxUjJmb0M2V2dCNXo4bEp5eURQUl9LZWVYNHIzVDZ5d1J1SjVBTWxzbk40YzNra3NMSGRFN1c0cnN5cVVYcG5sWUdGU3BDTHpwR1V4SEtCdzhtLVIwWjM1bDBNT1JaSGc?oc=5"
         }
       ]
     },
