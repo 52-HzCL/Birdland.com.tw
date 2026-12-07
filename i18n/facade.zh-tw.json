@@ -152,6 +152,9 @@
     [">We agree the print proof and hanging slot with you.<", ">在印刷前和你一起確認。<"],
     [">About these illustrations<", ">關於流程示意<"],
     [">Factory photos from Taiwan show other tools.<", ">台灣工廠照片呈現其他工具的製程。<"],
-    [">Manufacturing details<", ">製造能力與資料<"]
+    [">Manufacturing details<", ">製造能力與資料<"],
+    [">The controls behind the tool.<","><span class=\"mfg-phrase\">看得見的</span><wbr><span class=\"mfg-phrase\">製造把關。</span><"],
+    [">Inspect the blade<",">查看刀口細節<"],
+    [">Illustration · Blade edge and reference line<",">工程示意 · 刀口與對照線<"]
   ]
 }

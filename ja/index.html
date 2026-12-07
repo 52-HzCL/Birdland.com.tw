@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- i18n-src:1acb8681cdcd20ca1b5fe88f18752942fb1134fa -->
+<!-- i18n-src:9a5b850624c87c68e664b2dd2d1b98b73e645d8d -->
 <html lang="ja">
 <head>
   <script>try{localStorage.setItem("bl_lang","ja")}catch(e){}</script>
@@ -33,6 +33,8 @@
 <script src="../site-registry.js"></script>
 <script defer src="../buyer-navigation.js"></script>
 <link rel="stylesheet" href="../buyer-brief.css"><script src="../buyer-brief.js"></script>
+  <link rel="stylesheet" href="../manufacturing-proof.css?v=20261208a">
+  <script defer src="../manufacturing-proof.js?v=20261208a"></script>
 </head>
 <body>
   <a class="bl-skip" href="#main">本文へスキップ</a>
@@ -108,17 +110,32 @@
       </div>
     </section>
 
-    <details class="home-details" id="story-end"><summary>製造に関する詳細</summary>
-    <div class="bl-home-proof">
-      <article><h2 id="oem-title">はじめから、正しく</h2><p>管理されたOEM生産が、承認済みの仕様を再現性のある量産に変えます。</p></article>
-      <article><h2 id="production-title">供給を、止めない</h2><p>柔軟な生産計画が、材料・原産地・納期の変化を吸収します。</p></article>
-      <article><h2 id="quality-title">すべては、お客様のもの</h2><p>製品もブランドも市場も、お客様のものであり、当社のものではありません。</p></article>
+    <section class="bl-mfg" id="story-end" aria-labelledby="mfg-title">
+      <div class="mfg-inner">
+        <p class="mfg-kicker">製造に関する詳細</p>
+        <h2 class="mfg-title" id="mfg-title">工具の品質を支える管理。</h2>
+        <div class="mfg-stage">
+          <figure class="mfg-figure" data-detail="false">
+            <div class="mfg-frame" id="mfg-image">
+              <img class="mfg-view mfg-wide" src="../images/oem-film/assembly.webp" width="1152" height="768" loading="lazy" decoding="async" alt="閉じたはさみと基準輪郭の重ね合わせ。">
+              <img class="mfg-view mfg-close" src="../images/oem-film/blade.webp" width="1152" height="768" loading="lazy" decoding="async" aria-hidden="true" alt="刃の研削面を拡大した図。">
+              <svg class="mfg-mark" viewBox="0 0 1152 768" aria-hidden="true" focusable="false"><path d="M355 466 L487 424 L627 359" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="8 6"/><circle cx="487" cy="424" r="10" fill="#fcfbf7" stroke="currentColor" stroke-width="3"/></svg>
+            </div>
+            <figcaption class="mfg-caption">
+              <span>イメージ図：刃先と基準線</span>
+              <button class="mfg-toggle" type="button" aria-controls="mfg-image" aria-pressed="false" hidden><span class="mfg-plus" aria-hidden="true">+</span><span>刃先を詳しく見る</span></button>
+            </figcaption>
+          </figure>
+          <div class="mfg-promises">
+      <article><h3 id="oem-title">はじめから、正しく</h3><p>管理されたOEM生産が、承認済みの仕様を再現性のある量産に変えます。</p></article>
+      <article><h3 id="production-title">供給を、止めない</h3><p>柔軟な生産計画が、材料・原産地・納期の変化を吸収します。</p></article>
+      <article><h3 id="quality-title">すべては、お客様のもの</h3><p>製品もブランドも市場も、お客様のものであり、当社のものではありません。</p></article>
     </div>
-
-    <section class="bl-sixty" aria-labelledby="sixty-title">
-      <h2 id="sixty-title">一筋の仕事を、数字で。</h2>
-      <p class="bl-sixty-focus">園芸・農作業の手工具、それも鍛造・成形の金属加工を中心に &mdash; 他社ブランドの背後でつくっています。電動工具は扱わず、流行を追うこともなく、自社の小売ブランドを持つこともありません。それがこの会社のすべてです。</p>
-      <div class="bl-sixty-grid">
+        </div>
+        <section class="mfg-scope" aria-labelledby="sixty-title">
+      <h3 id="sixty-title">一筋の仕事を、数字で。</h3>
+      <p class="mfg-focus">園芸・農作業の手工具、それも鍛造・成形の金属加工を中心に &mdash; 他社ブランドの背後でつくっています。電動工具は扱わず、流行を追うこともなく、自社の小売ブランドを持つこともありません。それがこの会社のすべてです。</p>
+      <div class="mfg-metrics">
         <article><b>52</b><span>1974年からのOEM生産の年数</span></article>
         <article><b>180+</b><span>お客様のブランドの背後で手がけたプログラム</span></article>
         <article><b>9</b><span>この工場で扱う材料系統</span></article>
@@ -128,12 +145,13 @@
       <!-- S1-B: cert badge slot — certification badges render here once real
            certificate artwork/scans exist; until then the intro pack carries
            the only honest wording, "available on request". -->
-      <div class="bl-actions">
+      <div class="mfg-actions">
         <a href="../birdland-intro-pack.pdf" download>工場紹介資料(PDF)をダウンロード</a>
         <a href="../manufacturing.html">能力マトリクスを見る</a>
       </div>
     </section>
-    </details>
+      </div>
+    </section>
   </main>
 
   <footer class="bl-footer">

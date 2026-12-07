@@ -30,6 +30,8 @@
 <script src="site-registry.js"></script>
 <script defer src="buyer-navigation.js"></script>
 <link rel="stylesheet" href="buyer-brief.css"><script src="buyer-brief.js"></script>
+  <link rel="stylesheet" href="manufacturing-proof.css?v=20261208a">
+  <script defer src="manufacturing-proof.js?v=20261208a"></script>
 </head>
 <body>
   <a class="bl-skip" href="#main">Skip to content</a>
@@ -105,17 +107,32 @@
       </div>
     </section>
 
-    <details class="home-details" id="story-end"><summary>Manufacturing details</summary>
-    <div class="bl-home-proof">
-      <article><h2 id="oem-title">MAKE IT RIGHT</h2><p>Controlled OEM manufacturing turns approved specifications into repeatable production.</p></article>
-      <article><h2 id="production-title">KEEP SUPPLY MOVING</h2><p>Flexible production planning helps absorb material, origin and delivery change.</p></article>
-      <article><h2 id="quality-title">KEEP IT YOURS</h2><p>The product, brand and market remain the customer's—not ours.</p></article>
+    <section class="bl-mfg" id="story-end" aria-labelledby="mfg-title">
+      <div class="mfg-inner">
+        <p class="mfg-kicker">Manufacturing details</p>
+        <h2 class="mfg-title" id="mfg-title">The controls behind the tool.</h2>
+        <div class="mfg-stage">
+          <figure class="mfg-figure" data-detail="false">
+            <div class="mfg-frame" id="mfg-image">
+              <img class="mfg-view mfg-wide" src="images/oem-film/assembly.webp" width="1152" height="768" loading="lazy" decoding="async" alt="Closed shears aligned with the reference outline.">
+              <img class="mfg-view mfg-close" src="images/oem-film/blade.webp" width="1152" height="768" loading="lazy" decoding="async" aria-hidden="true" alt="Blade with a magnified view of the ground edge.">
+              <svg class="mfg-mark" viewBox="0 0 1152 768" aria-hidden="true" focusable="false"><path d="M355 466 L487 424 L627 359" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="8 6"/><circle cx="487" cy="424" r="10" fill="#fcfbf7" stroke="currentColor" stroke-width="3"/></svg>
+            </div>
+            <figcaption class="mfg-caption">
+              <span>Illustration · Blade edge and reference line</span>
+              <button class="mfg-toggle" type="button" aria-controls="mfg-image" aria-pressed="false" hidden><span class="mfg-plus" aria-hidden="true">+</span><span>Inspect the blade</span></button>
+            </figcaption>
+          </figure>
+          <div class="mfg-promises">
+      <article><h3 id="oem-title">MAKE IT RIGHT</h3><p>Controlled OEM manufacturing turns approved specifications into repeatable production.</p></article>
+      <article><h3 id="production-title">KEEP SUPPLY MOVING</h3><p>Flexible production planning helps absorb material, origin and delivery change.</p></article>
+      <article><h3 id="quality-title">KEEP IT YOURS</h3><p>The product, brand and market remain the customer's—not ours.</p></article>
     </div>
-
-    <section class="bl-sixty" aria-labelledby="sixty-title">
-      <h2 id="sixty-title">One line of work, measured.</h2>
-      <p class="bl-sixty-focus">Garden and field hand tools, forged and formed metal first &mdash; made behind other people&rsquo;s brands. Not power tools, not whatever is trending, and never a retail label of our own. That is the whole company.</p>
-      <div class="bl-sixty-grid">
+        </div>
+        <section class="mfg-scope" aria-labelledby="sixty-title">
+      <h3 id="sixty-title">One line of work, measured.</h3>
+      <p class="mfg-focus">Garden and field hand tools, forged and formed metal first &mdash; made behind other people&rsquo;s brands. Not power tools, not whatever is trending, and never a retail label of our own. That is the whole company.</p>
+      <div class="mfg-metrics">
         <article><b>52</b><span>Years of OEM manufacturing, since 1974</span></article>
         <article><b>180+</b><span>Programmes manufactured behind customer brands</span></article>
         <article><b>9</b><span>Material families run on this floor</span></article>
@@ -125,12 +142,13 @@
       <!-- S1-B: cert badge slot — certification badges render here once real
            certificate artwork/scans exist; until then the intro pack carries
            the only honest wording, "available on request". -->
-      <div class="bl-actions">
+      <div class="mfg-actions">
         <a href="birdland-intro-pack.pdf" download>Download the factory intro pack (PDF)</a>
         <a href="manufacturing.html">See the capability matrix</a>
       </div>
     </section>
-    </details>
+      </div>
+    </section>
   </main>
 
   <footer class="bl-footer">
