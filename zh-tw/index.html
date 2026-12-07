@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- i18n-src:9a5b850624c87c68e664b2dd2d1b98b73e645d8d -->
+<!-- i18n-src:b8ee0aa875cc710f96470826fb691550f10fc9ad -->
 <html lang="zh-Hant">
 <head>
   <script>try{localStorage.setItem("bl_lang","zh-tw")}catch(e){}</script>
@@ -33,8 +33,8 @@
 <script src="../site-registry.js"></script>
 <script defer src="../buyer-navigation.js"></script>
 <link rel="stylesheet" href="../buyer-brief.css"><script src="../buyer-brief.js"></script>
-  <link rel="stylesheet" href="../manufacturing-proof.css?v=20261208a">
-  <script defer src="../manufacturing-proof.js?v=20261208a"></script>
+  <link rel="stylesheet" href="../showroom.css?v=20261208">
+  <script defer src="../showroom.js?v=20261208"></script>
 </head>
 <body>
   <a class="bl-skip" href="#main">跳至內容</a>
@@ -110,47 +110,105 @@
       </div>
     </section>
 
-    <section class="bl-mfg" id="story-end" aria-labelledby="mfg-title">
-      <div class="mfg-inner">
-        <p class="mfg-kicker">製造能力與資料</p>
-        <h2 class="mfg-title" id="mfg-title"><span class="mfg-phrase">看得見的</span><wbr><span class="mfg-phrase">製造把關。</span></h2>
-        <div class="mfg-stage">
-          <figure class="mfg-figure" data-detail="false">
-            <div class="mfg-frame" id="mfg-image">
-              <img class="mfg-view mfg-wide" src="../images/oem-film/assembly.webp" width="1152" height="768" loading="lazy" decoding="async" alt="剪口閉合，與參考輪廓對位。">
-              <img class="mfg-view mfg-close" src="../images/oem-film/blade.webp" width="1152" height="768" loading="lazy" decoding="async" aria-hidden="true" alt="放大窗顯示同一片刀刃的研磨斜面。">
-              <svg class="mfg-mark" viewBox="0 0 1152 768" aria-hidden="true" focusable="false"><path d="M355 466 L487 424 L627 359" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="8 6"/><circle cx="487" cy="424" r="10" fill="#fcfbf7" stroke="currentColor" stroke-width="3"/></svg>
-            </div>
-            <figcaption class="mfg-caption">
-              <span>工程示意 · 刀口與對照線</span>
-              <button class="mfg-toggle" type="button" aria-controls="mfg-image" aria-pressed="false" hidden><span class="mfg-plus" aria-hidden="true">+</span><span>查看刀口細節</span></button>
-            </figcaption>
-          </figure>
-          <div class="mfg-promises">
-      <article><h3 id="oem-title">一次做對</h3><p>受控的 OEM 製造,把核准的規格變成可重複的量產。</p></article>
-      <article><h3 id="production-title">供應不斷線</h3><p>彈性的生產規劃,吸收材料、產地與交期的變動。</p></article>
-      <article><h3 id="quality-title">始終是你的</h3><p>產品、品牌與市場屬於客戶——不屬於我們。</p></article>
-    </div>
+    <section class="bl-showroom" id="story-end" aria-labelledby="sq-head">
+      <header class="sq-wrap">
+        <p class="sq-eyebrow">保密代工</p>
+        <h2 class="sq-head" id="sq-head"><span>只做後盾。</span> <em>不做對手。</em></h2>
+        <p class="sq-intro">你經營品牌，我們專心製造。</p>
+      </header>
+      <div class="sq-wrap sq-interface">
+        <p id="sq-swipe">左右滑動，物件跟著你動。</p>
+        <span class="sq-sr" id="sq-concept">概念示意</span>
+        <div class="sq-nav" hidden>
+          <button type="button" aria-controls="sq-rail" aria-label="上一張"><span aria-hidden="true">‹</span></button>
+          <span class="sq-progress" aria-hidden="true">01 / 06</span>
+          <button type="button" aria-controls="sq-rail" aria-label="下一張"><span aria-hidden="true">›</span></button>
         </div>
-        <section class="mfg-scope" aria-labelledby="sixty-title">
-      <h3 id="sixty-title">一條產品線,以數字衡量。</h3>
-      <p class="mfg-focus">園藝與農用手工具,以鍛造與成形金屬為主——都在別人的品牌之後製造。不做電動工具,不追流行,也從不推自有零售品牌。這就是整間公司。</p>
-      <div class="mfg-metrics">
-        <article><b>52</b><span>OEM 製造年資,自 1974 年起</span></article>
-        <article><b>180+</b><span>在客戶品牌之後完成的專案</span></article>
-        <article><b>9</b><span>這片廠區實際運轉的材料家族</span></article>
-        <article><b>76</b><span>製程、材料與包裝選項,逐項記錄並評級</span></article>
-        <article><b>159</b><span>38 種零件類型的材料路線,均有文件記錄</span></article>
       </div>
-      <!-- S1-B: cert badge slot — certification badges render here once real
-           certificate artwork/scans exist; until then the intro pack carries
-           the only honest wording, "available on request". -->
-      <div class="mfg-actions">
+      <div class="sq-rail" id="sq-rail" tabindex="0" role="region" aria-labelledby="sq-head" aria-describedby="sq-swipe sq-concept">
+        <article class="sq-card">
+          <div class="sq-stage" data-scene="legacy" aria-hidden="true">
+            <span class="sq-surface"></span>
+            <span class="sq-object" data-layer="rake" style="--x:25%;--y:17%;--w:27%;--h:65%;--sx:0%;--sy:0%"></span><span class="sq-object" data-layer="trowel" style="--x:46%;--y:11%;--w:30%;--h:69%;--sx:33.333333%;--sy:0%"></span><span class="sq-object" data-layer="hoe" style="--x:65%;--y:17%;--w:31%;--h:65%;--sx:66.666667%;--sy:0%"></span><span class="sq-mark">52</span>
+            <span class="sq-badge">概念示意</span>
+          </div>
+          <div class="sq-copy">
+            <p class="sq-index">01 / 06</p>
+            <h3 class="sq-title">52 年，交貨講信用。</h3>
+            <p class="sq-desc">自 1974 年做代工。從規格、供貨到出貨，開案時先把條件談清楚。</p>
+            <a class="sq-cta" href="contact.html">談供應計畫</a>
+          </div>
+        </article>
+        <article class="sq-card">
+          <div class="sq-stage" data-scene="boundary" aria-hidden="true">
+            <span class="sq-surface"></span>
+            <span class="sq-object" data-layer="tool" style="--x:50%;--y:12%;--w:43%;--h:72%;--sx:100%;--sy:0%"></span><span class="sq-object" data-layer="box" style="--x:14%;--y:23%;--w:51%;--h:70%;--sx:0%;--sy:50%"></span>
+            <span class="sq-badge">概念示意</span>
+          </div>
+          <div class="sq-copy">
+            <p class="sq-index">02 / 06</p>
+            <h3 class="sq-title">只做代工，從不競爭。</h3>
+            <p class="sq-desc">我們替你製造，不推自有零售品牌，也不和客戶爭市場。</p>
+            <a class="sq-cta" href="contact.html">談代工合作</a>
+          </div>
+        </article>
+        <article class="sq-card">
+          <div class="sq-stage" data-scene="concept" aria-hidden="true">
+            <span class="sq-surface"></span><span class="sq-technical"></span><svg class="sq-sketch" viewBox="0 0 480 220" aria-hidden="true"><g transform="rotate(-12 236 112)" fill="none" stroke="#bfe7fa" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 4"><path d="M131 105h126q14 0 14 10t-14 10H131q-14 0-14-10t14-10zm140 10h33m0 0q12-28 40-28h22m-62 28h63m-63 0q10 29 40 29h22"/><path opacity=".55" d="M113 76v77m258-77v77M124 78h237m-237 73h237"/></g></svg>
+            <span class="sq-object" data-layer="handle" style="--x:20%;--y:36%;--w:45%;--h:55%;--sx:66.666667%;--sy:50%"></span><span class="sq-object" data-layer="head" style="--x:51%;--y:22%;--w:34%;--h:64%;--sx:33.333333%;--sy:50%"></span>
+            <span class="sq-badge">概念示意</span>
+          </div>
+          <div class="sq-copy">
+            <p class="sq-index">03 / 06</p>
+            <h3 class="sq-title">從草圖到樣品。</h3>
+            <p class="sq-desc">帶用途、構想或樣品來，一起做下一款工具。</p>
+            <a class="sq-cta" href="contact.html">談產品開發</a>
+          </div>
+        </article>
+        <article class="sq-card">
+          <div class="sq-stage" data-scene="repeat" aria-hidden="true">
+            <span class="sq-surface"></span><span class="sq-guide"></span>
+            <span class="sq-object" data-layer="early" style="--x:13%;--y:28%;--w:29%;--h:64%;--sx:100%;--sy:50%"></span><span class="sq-object" data-layer="middle" style="--x:36%;--y:28%;--w:29%;--h:64%;--sx:100%;--sy:50%"></span><span class="sq-object" data-layer="late" style="--x:59%;--y:28%;--w:29%;--h:64%;--sx:100%;--sy:50%"></span>
+            <span class="sq-badge">概念示意</span>
+          </div>
+          <div class="sq-copy">
+            <p class="sq-index">04 / 06</p>
+            <h3 class="sq-title">照核准圖，做得出下一批。</h3>
+            <p class="sq-desc">按核准圖面與樣品，訂下一致的量產依據。</p>
+            <a class="sq-cta" href="contact.html">談圖面製造</a>
+          </div>
+        </article>
+        <article class="sq-card">
+          <div class="sq-stage" data-scene="flex" aria-hidden="true">
+            <span class="sq-surface"></span>
+            <span class="sq-object" data-layer="steel" style="--x:12%;--y:23%;--w:31%;--h:62%;--sx:0%;--sy:100%"></span><span class="sq-object" data-layer="grip" style="--x:35%;--y:28%;--w:31%;--h:62%;--sx:33.333333%;--sy:100%"></span><span class="sq-object" data-layer="pulp" style="--x:59%;--y:32%;--w:32%;--h:62%;--sx:66.666667%;--sy:100%"></span>
+            <span class="sq-badge">概念示意</span>
+          </div>
+          <div class="sq-copy">
+            <p class="sq-index">05 / 06</p>
+            <h3 class="sq-title">供應有變，先談方案。</h3>
+            <p class="sq-desc">材料、產地或交期有變，一起評估可行選項。</p>
+            <a class="sq-cta" href="contact.html">談供應選項</a>
+          </div>
+        </article>
+        <article class="sq-card">
+          <div class="sq-stage" data-scene="market" aria-hidden="true">
+            <span class="sq-surface"></span><span class="sq-hook"></span>
+            <span class="sq-object" data-layer="package" style="--x:30%;--y:23%;--w:40%;--h:69%;--sx:100%;--sy:100%"></span><span class="sq-object" data-layer="flap" style="--x:23%;--y:38%;--w:31%;--h:47%;--sx:0%;--sy:50%"></span>
+            <span class="sq-badge">概念示意</span>
+          </div>
+          <div class="sq-copy">
+            <p class="sq-index">06 / 06</p>
+            <h3 class="sq-title">包裝，為你的市場而做。</h3>
+            <p class="sq-desc">依你核准的規格，安排包材、標示與上架方式。</p>
+            <a class="sq-cta" href="contact.html">談包裝與標示</a>
+          </div>
+        </article>
+      </div>
+      <footer class="sq-wrap sq-foot">
         <a href="../birdland-intro-pack.pdf" download>下載工廠簡介資料包(PDF)</a>
         <a href="../manufacturing.html">查看能力矩陣</a>
-      </div>
-    </section>
-      </div>
+      </footer>
     </section>
   </main>
 

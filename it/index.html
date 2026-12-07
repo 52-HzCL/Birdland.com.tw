@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- i18n-src:9a5b850624c87c68e664b2dd2d1b98b73e645d8d -->
+<!-- i18n-src:b8ee0aa875cc710f96470826fb691550f10fc9ad -->
 <html lang="it">
 <head>
   <script>try{localStorage.setItem("bl_lang","it")}catch(e){}</script>
@@ -33,8 +33,8 @@
 <script src="../site-registry.js"></script>
 <script defer src="../buyer-navigation.js"></script>
 <link rel="stylesheet" href="../buyer-brief.css"><script src="../buyer-brief.js"></script>
-  <link rel="stylesheet" href="../manufacturing-proof.css?v=20261208a">
-  <script defer src="../manufacturing-proof.js?v=20261208a"></script>
+  <link rel="stylesheet" href="../showroom.css?v=20261208">
+  <script defer src="../showroom.js?v=20261208"></script>
 </head>
 <body>
   <a class="bl-skip" href="#main">Vai al contenuto</a>
@@ -110,47 +110,105 @@
       </div>
     </section>
 
-    <section class="bl-mfg" id="story-end" aria-labelledby="mfg-title">
-      <div class="mfg-inner">
-        <p class="mfg-kicker">Dettagli di produzione</p>
-        <h2 class="mfg-title" id="mfg-title">I controlli dietro ogni utensile.</h2>
-        <div class="mfg-stage">
-          <figure class="mfg-figure" data-detail="false">
-            <div class="mfg-frame" id="mfg-image">
-              <img class="mfg-view mfg-wide" src="../images/oem-film/assembly.webp" width="1152" height="768" loading="lazy" decoding="async" alt="Cesoia chiusa allineata al profilo di riferimento.">
-              <img class="mfg-view mfg-close" src="../images/oem-film/blade.webp" width="1152" height="768" loading="lazy" decoding="async" aria-hidden="true" alt="Lama con un dettaglio ingrandito del filo rettificato.">
-              <svg class="mfg-mark" viewBox="0 0 1152 768" aria-hidden="true" focusable="false"><path d="M355 466 L487 424 L627 359" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="8 6"/><circle cx="487" cy="424" r="10" fill="#fcfbf7" stroke="currentColor" stroke-width="3"/></svg>
-            </div>
-            <figcaption class="mfg-caption">
-              <span>Illustrazione · Filo e linea di riferimento</span>
-              <button class="mfg-toggle" type="button" aria-controls="mfg-image" aria-pressed="false" hidden><span class="mfg-plus" aria-hidden="true">+</span><span>Esamina la lama</span></button>
-            </figcaption>
-          </figure>
-          <div class="mfg-promises">
-      <article><h3 id="oem-title">FATTO A REGOLA D'ARTE</h3><p>Una produzione OEM controllata trasforma specifiche approvate in serie ripetibile.</p></article>
-      <article><h3 id="production-title">LA FORNITURA NON SI FERMA</h3><p>Una pianificazione flessibile della produzione assorbe i cambi di materiale, origine e consegna.</p></article>
-      <article><h3 id="quality-title">RESTA SUO</h3><p>Il prodotto, il marchio e il mercato restano del cliente — non nostri.</p></article>
-    </div>
+    <section class="bl-showroom" id="story-end" aria-labelledby="sq-head">
+      <header class="sq-wrap">
+        <p class="sq-eyebrow">Produzione OEM riservata</p>
+        <h2 class="sq-head" id="sq-head"><span>Dietro il tuo marchio.</span> <em>Mai un concorrente.</em></h2>
+        <p class="sq-intro">Scopri come possiamo lavorare insieme.</p>
+      </header>
+      <div class="sq-wrap sq-interface">
+        <p id="sq-swipe">Scorri o usa le frecce.</p>
+        <span class="sq-sr" id="sq-concept">Immagine concettuale</span>
+        <div class="sq-nav" hidden>
+          <button type="button" aria-controls="sq-rail" aria-label="Scheda precedente"><span aria-hidden="true">‹</span></button>
+          <span class="sq-progress" aria-hidden="true">01 / 06</span>
+          <button type="button" aria-controls="sq-rail" aria-label="Scheda successiva"><span aria-hidden="true">›</span></button>
         </div>
-        <section class="mfg-scope" aria-labelledby="sixty-title">
-      <h3 id="sixty-title">Una sola linea di lavoro, misurata.</h3>
-      <p class="mfg-focus">Attrezzi manuali da giardino e da campo, anzitutto in metallo forgiato e formato &mdash; prodotti dietro i marchi altrui. Niente elettroutensili, niente mode del momento e mai un marchio al dettaglio nostro. Questa è tutta l'azienda.</p>
-      <div class="mfg-metrics">
-        <article><b>52</b><span>Anni di produzione OEM, dal 1974</span></article>
-        <article><b>180+</b><span>Programmi realizzati dietro i marchi dei clienti</span></article>
-        <article><b>9</b><span>Famiglie di materiali lavorate in questo stabilimento</span></article>
-        <article><b>76</b><span>Opzioni di processo, materiale e imballaggio, documentate e valutate</span></article>
-        <article><b>159</b><span>Percorsi di materiale documentati su 38 tipi di pezzo</span></article>
       </div>
-      <!-- S1-B: cert badge slot — certification badges render here once real
-           certificate artwork/scans exist; until then the intro pack carries
-           the only honest wording, "available on request". -->
-      <div class="mfg-actions">
+      <div class="sq-rail" id="sq-rail" tabindex="0" role="region" aria-labelledby="sq-head" aria-describedby="sq-swipe sq-concept">
+        <article class="sq-card">
+          <div class="sq-stage" data-scene="legacy" aria-hidden="true">
+            <span class="sq-surface"></span>
+            <span class="sq-object" data-layer="rake" style="--x:25%;--y:17%;--w:27%;--h:65%;--sx:0%;--sy:0%"></span><span class="sq-object" data-layer="trowel" style="--x:46%;--y:11%;--w:30%;--h:69%;--sx:33.333333%;--sy:0%"></span><span class="sq-object" data-layer="hoe" style="--x:65%;--y:17%;--w:31%;--h:65%;--sx:66.666667%;--sy:0%"></span><span class="sq-mark">52</span>
+            <span class="sq-badge">Immagine concettuale</span>
+          </div>
+          <div class="sq-copy">
+            <p class="sq-index">01 / 06</p>
+            <h3 class="sq-title">52 anni. Sulla fiducia.</h3>
+            <p class="sq-desc">OEM dal 1974. Prima di produrre, concordiamo specifiche, fornitura e consegna.</p>
+            <a class="sq-cta" href="contact.html">Pianifica la fornitura</a>
+          </div>
+        </article>
+        <article class="sq-card">
+          <div class="sq-stage" data-scene="boundary" aria-hidden="true">
+            <span class="sq-surface"></span>
+            <span class="sq-object" data-layer="tool" style="--x:50%;--y:12%;--w:43%;--h:72%;--sx:100%;--sy:0%"></span><span class="sq-object" data-layer="box" style="--x:14%;--y:23%;--w:51%;--h:70%;--sx:0%;--sy:50%"></span>
+            <span class="sq-badge">Immagine concettuale</span>
+          </div>
+          <div class="sq-copy">
+            <p class="sq-index">02 / 06</p>
+            <h3 class="sq-title">Mai un tuo concorrente.</h3>
+            <p class="sq-desc">Produciamo per il tuo marchio, senza un nostro marchio al dettaglio in concorrenza.</p>
+            <a class="sq-cta" href="contact.html">Parla di OEM</a>
+          </div>
+        </article>
+        <article class="sq-card">
+          <div class="sq-stage" data-scene="concept" aria-hidden="true">
+            <span class="sq-surface"></span><span class="sq-technical"></span><svg class="sq-sketch" viewBox="0 0 480 220" aria-hidden="true"><g transform="rotate(-12 236 112)" fill="none" stroke="#bfe7fa" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 4"><path d="M131 105h126q14 0 14 10t-14 10H131q-14 0-14-10t14-10zm140 10h33m0 0q12-28 40-28h22m-62 28h63m-63 0q10 29 40 29h22"/><path opacity=".55" d="M113 76v77m258-77v77M124 78h237m-237 73h237"/></g></svg>
+            <span class="sq-object" data-layer="handle" style="--x:20%;--y:36%;--w:45%;--h:55%;--sx:66.666667%;--sy:50%"></span><span class="sq-object" data-layer="head" style="--x:51%;--y:22%;--w:34%;--h:64%;--sx:33.333333%;--sy:50%"></span>
+            <span class="sq-badge">Immagine concettuale</span>
+          </div>
+          <div class="sq-copy">
+            <p class="sq-index">03 / 06</p>
+            <h3 class="sq-title">Dallo schizzo al campione.</h3>
+            <p class="sq-desc">Porta un’idea, un’applicazione o un prototipo per il prossimo utensile.</p>
+            <a class="sq-cta" href="contact.html">Sviluppa un utensile</a>
+          </div>
+        </article>
+        <article class="sq-card">
+          <div class="sq-stage" data-scene="repeat" aria-hidden="true">
+            <span class="sq-surface"></span><span class="sq-guide"></span>
+            <span class="sq-object" data-layer="early" style="--x:13%;--y:28%;--w:29%;--h:64%;--sx:100%;--sy:50%"></span><span class="sq-object" data-layer="middle" style="--x:36%;--y:28%;--w:29%;--h:64%;--sx:100%;--sy:50%"></span><span class="sq-object" data-layer="late" style="--x:59%;--y:28%;--w:29%;--h:64%;--sx:100%;--sy:50%"></span>
+            <span class="sq-badge">Immagine concettuale</span>
+          </div>
+          <div class="sq-copy">
+            <p class="sq-index">04 / 06</p>
+            <h3 class="sq-title">Il tuo disegno. Il nostro riferimento.</h3>
+            <p class="sq-desc">Disegno approvato e campione guidano la produzione in serie.</p>
+            <a class="sq-cta" href="contact.html">Esamina il tuo disegno</a>
+          </div>
+        </article>
+        <article class="sq-card">
+          <div class="sq-stage" data-scene="flex" aria-hidden="true">
+            <span class="sq-surface"></span>
+            <span class="sq-object" data-layer="steel" style="--x:12%;--y:23%;--w:31%;--h:62%;--sx:0%;--sy:100%"></span><span class="sq-object" data-layer="grip" style="--x:35%;--y:28%;--w:31%;--h:62%;--sx:33.333333%;--sy:100%"></span><span class="sq-object" data-layer="pulp" style="--x:59%;--y:32%;--w:32%;--h:62%;--sx:66.666667%;--sy:100%"></span>
+            <span class="sq-badge">Immagine concettuale</span>
+          </div>
+          <div class="sq-copy">
+            <p class="sq-index">05 / 06</p>
+            <h3 class="sq-title">Quando la fornitura cambia.</h3>
+            <p class="sq-desc">Valutiamo insieme opzioni su materiali, origine e consegna.</p>
+            <a class="sq-cta" href="contact.html">Esplora le alternative</a>
+          </div>
+        </article>
+        <article class="sq-card">
+          <div class="sq-stage" data-scene="market" aria-hidden="true">
+            <span class="sq-surface"></span><span class="sq-hook"></span>
+            <span class="sq-object" data-layer="package" style="--x:30%;--y:23%;--w:40%;--h:69%;--sx:100%;--sy:100%"></span><span class="sq-object" data-layer="flap" style="--x:23%;--y:38%;--w:31%;--h:47%;--sx:0%;--sy:50%"></span>
+            <span class="sq-badge">Immagine concettuale</span>
+          </div>
+          <div class="sq-copy">
+            <p class="sq-index">06 / 06</p>
+            <h3 class="sq-title">Packaging per il tuo mercato.</h3>
+            <p class="sq-desc">Materiali, etichette ed esposizione seguono le specifiche approvate.</p>
+            <a class="sq-cta" href="contact.html">Parla di packaging</a>
+          </div>
+        </article>
+      </div>
+      <footer class="sq-wrap sq-foot">
         <a href="../birdland-intro-pack.pdf" download>Scarichi il dossier di presentazione della fabbrica (PDF)</a>
         <a href="../manufacturing.html">Consulti la matrice delle capacità</a>
-      </div>
-    </section>
-      </div>
+      </footer>
     </section>
   </main>
 
