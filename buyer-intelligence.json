@@ -1,50 +1,95 @@
 {
   "version": 1,
-  "edition": "09 Dec 2026, 12:30 UTC",
+  "edition": "10 Dec 2026, 15:11 UTC",
   "news_status": "current",
   "stories": [
+    {
+      "id": "04103382c8600a7d",
+      "event": "china s consumer and factory gate inflation slow",
+      "title": "China’s Consumer and Factory-Gate Inflation Slow",
+      "topic": "china",
+      "date": "2026-12-10",
+      "source": "Caixin Global",
+      "source_tier": "local English media",
+      "links": [
+        {
+          "source": "Caixin Global",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdTVHSXAtWGgwQ1ZKaHhQWGRnQXcteURGOHlNdG1fN2g5LS0zVHpHRGFUc0ZRUmJ0THFJdEU5cUc1M2xBUlI1bmFUWnowdFduUXlITlc1a25ORm1XQ2N2WWtybXVxeW9hUzVhYktIci1jZ1c0cVE5UTV5M2J1V29YZzBZSXJiNXdfS3p0cHBvc0lqOTJZYjB4aGh1WERUa2dnS2VJdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ad7250d3c04b5aa8",
+      "event": "qian an upgrades steel industry to drive high quality development in n china s hebei",
+      "title": "Qian'an upgrades steel industry to drive high-quality development in N China's Hebei",
+      "topic": "china",
+      "date": "2026-12-10",
+      "source": "Xinhua",
+      "source_tier": "local English media",
+      "links": [
+        {
+          "source": "Xinhua",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XczZVM0lQaDFTZWJVNDVYZ0w5ZTcwanI0RmxTVkoyUmktMndIR2Q4andtdWwtclM5QU9sZVBfVHc5dmxKVFoxZ2FBTms5WDlnSkRjN1cyZGF4c0FCNHRxaHNwamJIV0NkT3UzLUE3anRrYmFwQmZqTnpxVE0?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "cdaca436d403ffa9",
+      "event": "freight right warns of potential year end surge in china us freight rates",
+      "title": "Freight Right warns of potential year-end surge in China–US freight rates",
+      "topic": "shipping",
+      "date": "2026-12-10",
+      "source": "Container News",
+      "source_tier": "context",
+      "links": [
+        {
+          "source": "Container News",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV1A0U1B5NldjMUhnRlluSnpPOW9jcEU5aURFQ1FKVFhQdmgyUUlyM2tGOVRnSF9iWlVubzZWaFNEamxhZld0dldUUFhIR3RJc0Q1NUE1NFl2RVA4dXhPT3lfZGJmMkI2T1BtT3kweUlQalBQVkNIakdBZjk2X1pheWVBZlhXYjM1YjR5eFM1V2tscFcyZG1lRGFMRHNzMTdPY2lj?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "05d13353d7769475",
+      "event": "exports at near record highs",
+      "title": "Exports at near-record highs",
+      "topic": "taiwan",
+      "date": "2026-12-09",
+      "source": "Taipei Times",
+      "source_tier": "local English media",
+      "links": [
+        {
+          "source": "Taipei Times",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhSU5KQzluODV2dkxPSTFTeF9MS0tldTZUQmVtS0tsOXBpR0gxb2N3NHgxYWtPcGZ0U3g3VjdCckhrX25LbWlyeTQtM2dIak9VWUZBUFRNYnlySkxDNE9TbjV6ajVuM0J4ZF9nZkVzMXUtdHlSeEE?oc=5"
+        }
+      ]
+    },
     {
       "id": "aeacd2ba869bc3c0",
       "event": "power transmission gear exports speed up",
       "title": "Power transmission gear exports speed up",
       "topic": "china",
       "date": "2026-12-09",
-      "source": "China Daily Global Edition",
+      "source": "China Daily",
       "source_tier": "local English media",
       "links": [
         {
-          "source": "China Daily Global Edition",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORDQ2MlFNSmsxSmhFZm9SSXQ3SFUxdV9LYTFYaVVhWFZYeElyMUVRNGFoMTZDZFJPMUdQLVdRYW8tY0JOUF9reTJ1UFNzVmtqZm9OSjZZMkdqa2E1bzZUQ1B6eU5xbUxURFlnQm90LW1ybEJtc3g3YnVyWkZBSWNkekhB?oc=5"
+          "source": "China Daily",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwSnBQT08xRjI1V2YxbnV0QXZzMU4wRFJMbE84c0k2RDdUdWlYamNNbUZLQW5KUllDOXdHUTUwakJORlloeWZ0dlNCWXhiV1UtS2cyWDkzRGVPaTJ2d3FNcjJlSkVveVhWNnFZdVlHd2lVbTNUYWZwQTdiSkR6dw?oc=5"
         }
       ]
     },
     {
-      "id": "7e8f172519376fa6",
-      "event": "j 35a showcases china s advanced aircraft manufacturing",
-      "title": "J-35A showcases China's advanced aircraft manufacturing",
-      "topic": "china",
+      "id": "db39503804355620",
+      "event": "growing shipping capacity putting pressure on european freight rates with further easing expected in 2027",
+      "title": "Growing shipping capacity putting pressure on European freight rates, with further easing expected in 2027",
+      "topic": "shipping",
       "date": "2026-12-09",
-      "source": "CGTN",
-      "source_tier": "local English media",
+      "source": "American Journal of Transportation",
+      "source_tier": "context",
       "links": [
         {
-          "source": "CGTN",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaHFlVTJzY0FnNS1QTVU5ejVlVS1tYVJqOUEzejY5c0JtdzZLcnZfVXBrSmp0eFpQVm83aHcwcDloSE81NHFyY1hIdjE0azAyVmhCRV9xY05CemVZX2JqM0ZLX3VRZzhpMUs1Y28wdWdmdWp5ZE5UVjRNNXpmaWdHaEItWU5iN1RGLVBKSmdKMTF0ejZJS1EteTh3Q1JWMnN2dllteUFwMU83Tmk4VXVlN09R?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "75b987cc54465f66",
-      "event": "china sees slower growth in factory gate prices and consumer inflation",
-      "title": "China sees slower growth in factory-gate prices and consumer inflation",
-      "topic": "china",
-      "date": "2026-12-09",
-      "source": "South China Morning Post",
-      "source_tier": "local English media",
-      "links": [
-        {
-          "source": "South China Morning Post",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeVBCYkR1MHl5aXM0bjZMbFVrRWx4ZFVNQnZSVlQ1NEZxOWpNTFpDV1B0eUZBMjZkMExTNFdvdUJNR0ZUa0lhYWhSdGhUMEVKeDltQUN2MjgzbXRodUNHWXFqNEFzWDViT2RYUlhnejF5dGg0WGtaODZ1YWJBVzM4cjd5V0VrMDJlZFd4YkY3bTlyOTB1aV94NnN0MTExZVdFc1B4Y2NTbUdpYjBmeVRPMVctaWxqSnJFX1lWTHpyZ0N6UDNObzhWZUFEaC1YSVFIczlwM2VaTllMVkZU0gHcAUFVX3lxTE1QbEM3LUdZbUU2YWZWeEVtU05PelRmeHlLZEhQUGlGTVc3ekF3QUgyb1NEcG5IZE5YbUdBVGZIcUgyOGdIR29JWDlaX2xjUHo5Tk1CYVlnWmJMUHlqZWxwdnhjRXVRbUFiZzVEcnJlNUkwbmloTkt4cG5kVERSb1dFVkVCOEV0dVo2M0dPTDV1Uk95eHRvSllqUmIzUlM3cWdjTjByVmVvbHlQTzdPV19lMWhBU1JSMWQxYjBFYTRpU2xkZ3J2MkpmRUJDbDF4R3o4SGU3V1ZzWkdsZjU?oc=5"
+          "source": "American Journal of Transportation",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQT0JNaXQ0VUx4YTN3ZTJRMkVidHI3X3hIQUQ1TV9aajBHWi1aNXRoQ0FLTTNVQ2d1UC1Zb0p3Tk5zUHJXdEMzejFMRGpfYmp3S2Z3UUZGZEFHdUxqZU52bGZ3QWhzd0xpYTVJdzdsVlhsMFhfU2o0OHJSTlJlVlR0X182dFlNNkdZWDY3V0pHVGU4TGZUUXNrU0ktc3k1SU55TmhsV2g3SHBJRTdkMDhkSE1hWEF6Q0tJdjlwb01UM0JhSFNoQzhTS2ZONA?oc=5"
         }
       ]
     },
@@ -94,17 +139,62 @@
       ]
     },
     {
-      "id": "1f0b96554119dc55",
-      "event": "ningbo ocean shipping insists car carrier push is no bet on high freight rates",
-      "title": "Ningbo Ocean Shipping insists car carrier push is no bet on high freight rates",
-      "topic": "shipping",
+      "id": "952ed65395247d00",
+      "event": "china s auto exports exceed 10m in jan nov highlight nation s rise as global automotive powerhouse",
+      "title": "China’s auto exports exceed 10m in Jan-Nov, highlight nation’s rise as global automotive powerhouse",
+      "topic": "china",
       "date": "2026-12-09",
-      "source": "TradeWinds News",
-      "source_tier": "context",
+      "source": "Global Times",
+      "source_tier": "local English media",
       "links": [
         {
-          "source": "TradeWinds News",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTGNBSlJBRklUUmlpWkQ0UmNFMHRld1pMRDRJSFk1RzlfLWxxTWpWMlktamNvUGRvVzVpR0kzZ1AtNV9CeWN0enloWE1lZ2tET045dXVUNldpX2FOaHBET1hGTGhTeEZQeC1QUjJPY1EwQWNxeGV2UnZiUmdFeVUyRF9TTGtNdXFZT1RONndtUVIxbFM4aEdBME1zZmk2ekxmVWFuZUdnX0xiQkJtQW4yUmJUMWI3bmFIM0YtbENjTm05QXhqMVFIMw?oc=5"
+          "source": "Global Times",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NWmxJU0hCYlZsQmV2cTJiQklTVmo1Nkphbm5tX3R3cTlnZHRXMjlPR2dHdXBMd2Y1NnQ3LWZHaDdPOWVGU3k2OFB2S3UyQUZFVERTLS1MdmJrVGdtS29PUUJ3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "7e8f172519376fa6",
+      "event": "j 35a showcases china s advanced aircraft manufacturing",
+      "title": "J-35A showcases China's advanced aircraft manufacturing",
+      "topic": "china",
+      "date": "2026-12-09",
+      "source": "CGTN",
+      "source_tier": "local English media",
+      "links": [
+        {
+          "source": "CGTN",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaHFlVTJzY0FnNS1QTVU5ejVlVS1tYVJqOUEzejY5c0JtdzZLcnZfVXBrSmp0eFpQVm83aHcwcDloSE81NHFyY1hIdjE0azAyVmhCRV9xY05CemVZX2JqM0ZLX3VRZzhpMUs1Y28wdWdmdWp5ZE5UVjRNNXpmaWdHaEItWU5iN1RGLVBKSmdKMTF0ejZJS1EteTh3Q1JWMnN2dllteUFwMU83Tmk4VXVlN09R?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c7231f64bb472fd6",
+      "event": "polish dairy hoping to increase exports to china",
+      "title": "Polish dairy hoping to increase exports to China",
+      "topic": "china",
+      "date": "2026-12-09",
+      "source": "CGTN",
+      "source_tier": "local English media",
+      "links": [
+        {
+          "source": "CGTN",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcmZ3WEk2LXdxeUdsQk9qejcxVHJfMTlHRzZnZmJuZlRDNzVCN0FGUVZkdkxfYjBFSlk5VTE5a3FUakMwdThMbkpmZlNVWUpvc3RobkhDOFNadzNmSjlZVXhEYW5CRDFfV2ZaUUFVclNmcFV2bzVwNFlKVFFWZDdRaWhJRGg3LW1JNFFFRDlwV3pEdU5YRTIzS1RLTExuX0hkYXYta2ZXLUFMXzQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "38a9884e57acee9b",
+      "event": "imports outpace exports china s domestic demand on the rise",
+      "title": "Imports outpace exports: China's domestic demand on the rise",
+      "topic": "china",
+      "date": "2026-12-09",
+      "source": "CGTN",
+      "source_tier": "local English media",
+      "links": [
+        {
+          "source": "CGTN",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbUlRaVZOZVJfdi12ZWc5dkd6SThFQ3BlbkZqbGRjdGRIcWQzUzZEcUpCeWE1akRjQXJ3MWU5TU5BeWRxMFk4Nk1fRWk0MlhuTFZvdnYzNEJiYUNtemVBdzFXTk9ORi1pVU1wSDJOTHZPRm5Wa0QzT3gxZ016WjhXcVo4R0F6LURLdnN5ckNmVXNsQmNQcU45RDlaSkFmRVdyV0tDc284T2dYb0NCbkdwMHBQaW9oLWxqWkNDM2xLeFllUQ?oc=5"
         }
       ]
     },
@@ -124,66 +214,17 @@
       ]
     },
     {
-      "id": "4c62a882ec06ea74",
-      "event": "news container freight futures sales a threat to asia europe rates",
-      "title": "News Container freight futures sales a threat to Asia-Europe rates",
-      "topic": "shipping",
+      "id": "b7ec9b67ccb81323",
+      "event": "china s november crude imports recover to prewar levels onshore stocks rise",
+      "title": "China's November crude imports recover to prewar levels, onshore stocks rise",
+      "topic": "tariff",
       "date": "2026-12-08",
-      "source": "The Loadstar",
-      "source_tier": "context",
+      "source": "Reuters",
+      "source_tier": "trade",
       "links": [
         {
-          "source": "The Loadstar",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTWZOblAycFkxS3dLNFZVU3RTTm9pVDNqZ3dyMU5EWFQwa3BPOVAyV21qYjVVT3VfYUNBczhKSFd3Q2dPZ0w3MnZRaEs0V19RX1F0OVVWTXphUFR0ck1McGxNS29yUE15MEJubVVFcVg5eXVOdFh1Z0Nibmx0S0pqUXI4cHdHdHB6MmFCdXJ5UQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "5e601cdcdfe2c74d",
-      "event": "c h robinson highlights freight capacity shifts and trade uncertainty heading into 2027",
-      "title": "C.H. Robinson highlights freight capacity shifts and trade uncertainty heading into 2027",
-      "topic": "shipping",
-      "date": "2026-12-08",
-      "source": "Container News",
-      "source_tier": "context",
-      "links": [
-        {
-          "source": "Container News",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQT3N3UzltTzRteUo4ZElXaXY4MEJaRGVZekZMX0hOYzk4Ni03eklkaFN0TjJ1ODZCZG94ekNpSnhlVXBzbFVScXBxYXN1YU5xYzh0V3R5clp5RDJHZ002UnotUFZfWHRzNllHSVdRdGk1REFiYXMyNUNHYko2MHNSZV9FUW05Sjd1N2dxS3lUV3dxWWR4VzB0Tk1QYk1QeFFJdjVYdDB4OUJkT0pjWWV0VDV4dTZRdw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "5f44fdb481e7aa3a",
-      "event": "global carmakers tap nation s manufacturing upgrade",
-      "title": "Global carmakers tap nation's manufacturing upgrade",
-      "topic": "china",
-      "date": "2026-12-08",
-      "source": "China Daily",
-      "source_tier": "local English media",
-      "links": [
-        {
-          "source": "China Daily",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvdnhjRE9rMlh0aHZTcVpiTHlQa1RObXlwUUg5a1VEVXpDVnhsS3BlUFhNbFktVHVJSjNFckRIRmREeFpaUWlpOG13bHpaS1NxdTJ2SjYwLTRQYU9DdjVfV2dxelAycURkcnZDQXpndTh0SnlISkZnRTExTFRTQQ?oc=5"
-        },
-        {
-          "source": "China Daily Global Edition",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdGRpWFlSbDVuRXhOVkpHWjhfNmFKWXV2WlAyUUpEREIxbHhPRWZ6WmJXYTVsZjg2aVVPOGg1N21EdjdkaTNpNXZUY1hORThBMlpWQjB6MDRrRFpmNERweHBhTnpzMVJqSnVPNFVUQkFtNC1nakpCNWNjT3U0U3dwcDd3?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "7d778d55f7ae3780",
-      "event": "china s exports jump imports surge as trade surplus nears record",
-      "title": "China’s exports jump, imports surge as trade surplus nears record",
-      "topic": "china",
-      "date": "2026-12-08",
-      "source": "South China Morning Post",
-      "source_tier": "local English media",
-      "links": [
-        {
-          "source": "South China Morning Post",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZlVPNFIwU29NaHYwRllpdXVKUi1VU0ljMnJKTzg4VHlKWmJ5LW5PaDNjcXhidDJON1l6bmtPSmpSMUhfY0FxVThDVHZONDQxVkVEVm82MGlhWktjbXgwaXdtTlByM1lheWx5VU1lRmU4Z1RpWHpSU2xvRVk4LWF4a0Z5RkVQcG5EWHV5Mml6d2R0NkZmaENqajdhb0JGSXFyeHRlcG9zbjUwRHJVTkFoMk5pa3lIRjlQZmZacGs3bk5peG5IRWI1ZzJwenRhQ2t00gHQAUFVX3lxTE83Z0c3cUFzSktzUDJNQXZpTkxpQy14T1BWTVdZX2w0NVYwUXJMQ2hrTmVORzFtSjFPemtqWjFMaTFMdVNTRXA5WDQ1ak5OR25zSFRhOFNYTmhjU1FKQVFOcy1FOTc4Y1N0MDI5TFdESEEzanA1SWRxS19zdVA1eTFVN1ZhVUJYM0pSRGcyVjJ1XzFoZEVhRjZvajBVbHdhN2JFR1M1RkFNZHB1Z1BtUy1helVRc3l3RVJObDhFVnlvMVhrTS13Z1Jmak0yUThfeXk?oc=5"
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRVc4Ymdwa0RPZkNPQTh6X1pGbkZtdk5FaGhSUTVMM1g3MWVwV3dqbUJva3pITVMyX3kwSU5aUVIxSTlvby1rcHZSYUxhdzA0SHNQdnhYeWVOY3MxLXNYQXFzTEVKNkJxTVNUY1cxajRDUk4yY1RpbUdlS2V2ZzdnRkR2eWVWcHYwdlNmczFtN1BXRTVwRHlDcDJCZ09McmVrNjd1cnJ1dFBkQkU?oc=5"
         }
       ]
     },
@@ -199,21 +240,6 @@
         {
           "source": "Taiwan News",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDWXlBZzY0eS1jcllyLU9xRzVZVDlsNjlyUDZINjRvVGNiWW13eVBGanhta054U3VmRmZBZ3kwS1g1M0FfNVBVSEZyT3pNNjVuWnFHUFJFQXQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "967d9573a53053a4",
-      "event": "rate of manufacturing growth slows",
-      "title": "Rate of manufacturing growth slows",
-      "topic": "taiwan",
-      "date": "2026-12-01",
-      "source": "Taipei Times",
-      "source_tier": "local English media",
-      "links": [
-        {
-          "source": "Taipei Times",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pMXpRbHpUMWRIYlBwLXFZUXBETjZ4bzZjWVJtU2xEd0Jqbk9teGRRT0E4bnVNM19Kcmp4V0hCVnZkY1h4MksyMFVnbi0waHYydF96LVhNdklQbTE5c1hJX2Q0Q0NTOXljT3pTcE01OXRiZ3cyMUE?oc=5"
         }
       ]
     },
@@ -244,21 +270,6 @@
         {
           "source": "United States Trade Representative (.gov)",
           "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOTkEyNURkNHpLUUVMYUd2cTc3bm5oTXByZWxhaVhBZXVoSTRkRlBMbk53Vk85MHNRVlJxNWNSM1dPYWd4YmlSWVRlWG9oS3JCUHVCWkVieXNJalZHMlNaWTIxZkZZX2Y1RGpGOEpGLXJnekxMRzQ0aGFaNGdaN091M3dodUllUlczbzZPNFdjdnF3UV91UlowS0l2WFZfQlNqMDEySl9wUm9PYUVVcHowdjFBQURfVE5rQlFoX2l4RXgzNDk5NjUtQmdWV01ldzdSc19GUHVMZHZqeU1hTWMwNFdIVXQzNXBEYnowd0V4X2puaFBhVDBld18yc2FiZkZSaU1OQnMwdw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "d05d85847e40b993",
-      "event": "trump set to add new sweeping tariffs undeterred by midterms defeat",
-      "title": "Trump set to add new sweeping tariffs, undeterred by midterms defeat",
-      "topic": "tariff",
-      "date": "2026-11-25",
-      "source": "Reuters",
-      "source_tier": "trade",
-      "links": [
-        {
-          "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNklFaE54bEV6OGdKT29ScUxHUlZwRDNyREJ0MzBSZzZGdnptTkVxaXNHeWx2WjFWYVMzMzdMeU92dC1PVmYyZ1BTT3lCTWVRVnJ5ODFEb0NXYWpDd1ZQUlg4bkZ5QVAyck9KQUhMbldjY2FqMmtsZGs3MTFUY0xLZm9wMWRRTFAyS3VvZUZ6Wnk0VzlxTjR3VS1GSkJ1S3VCU2xmZ09FX1E5dUVjTUhfR21wMG1pcktxdGc?oc=5"
         }
       ]
     }
