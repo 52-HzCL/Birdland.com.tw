@@ -1,35 +1,95 @@
 {
   "version": 1,
-  "edition": "10 Dec 2026, 15:11 UTC",
+  "edition": "11 Dec 2026, 16:13 UTC",
   "news_status": "current",
   "stories": [
     {
-      "id": "04103382c8600a7d",
-      "event": "china s consumer and factory gate inflation slow",
-      "title": "China’s Consumer and Factory-Gate Inflation Slow",
+      "id": "4bea95f3ee96a411",
+      "event": "taiwan s compal advances quantum computing development with hardware test",
+      "title": "Taiwan's Compal advances quantum computing development with hardware test",
+      "topic": "taiwan",
+      "date": "2026-12-11",
+      "source": "Taiwan News",
+      "source_tier": "local English media",
+      "links": [
+        {
+          "source": "Taiwan News",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBlMjE5MnpCczlYN3BrWDd6ZEZ0aFFLdUtJNXVpYmtTZlJPWjNkZlV3MVRxbmU0Vy0xTHFmNzBsTVJ6NjY2VWN2SzczTm5RcFFKNjZYYWhtYm8?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "64331c44b04fec5a",
+      "event": "different customer needs for computing power related products are changing factory production zte vp says",
+      "title": "Different Customer Needs for Computing Power-Related Products Are Changing Factory Production, ZTE VP Says",
       "topic": "china",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
+      "source": "Yicai Global",
+      "source_tier": "local English media",
+      "links": [
+        {
+          "source": "Yicai Global",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPb1liN1J0VjAxVEFVU2l0ZUE0aU9wNVp1LTU3OWxfcWNhMHZueFNuVmRXZ0FrT1o4cjNkTzdDcUppbm4wMjVPRlA5cUk3T1ItZndrajBMR0hSdmRjRkhjaXpRM0s0dmNpbW1jdDZjQUloR2dQU1UxdXVUNGdxN1RwZEFkMjN5M0hyUGtMRTRMTFJtd01ubGRaNFhOTDVOZW9jbHFiYTc0OW4zNWpNeTh3b1RJM2VNZVlEeUgtT3dLMWJpVFB5Z1FrTlR3VUFJZWNpaXVNaw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "04321d4f107fe9ea",
+      "event": "chart of the day china s yearly car exports top 10 million for first time",
+      "title": "Chart of the Day: China’s Yearly Car Exports Top 10 Million for First Time",
+      "topic": "china",
+      "date": "2026-12-11",
       "source": "Caixin Global",
       "source_tier": "local English media",
       "links": [
         {
           "source": "Caixin Global",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdTVHSXAtWGgwQ1ZKaHhQWGRnQXcteURGOHlNdG1fN2g5LS0zVHpHRGFUc0ZRUmJ0THFJdEU5cUc1M2xBUlI1bmFUWnowdFduUXlITlc1a25ORm1XQ2N2WWtybXVxeW9hUzVhYktIci1jZ1c0cVE5UTV5M2J1V29YZzBZSXJiNXdfS3p0cHBvc0lqOTJZYjB4aGh1WERUa2dnS2VJdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVGcxMThXMWROa0ZxWGdJVExUZnlxMnVpUjVtZHFGdVR5TXFnVmVtMmZLVDFUbGhfVXhWenloTG5EX3pOQVhkOEx3N3hpMWZNMTYxZmZPeEVQY01tUmgxQmN4dThBbFppQWlmZWY1bHNyUWREWWFPVEE3dWNXazN1Zlh5bktfMmFzbW44cVczN09jWGNVZEJyUGVRb1hxXy1PaDRNY3lkdGxpUVFtWUtNczMta0NtS19QNlVzZw?oc=5"
         }
       ]
     },
     {
-      "id": "ad7250d3c04b5aa8",
-      "event": "qian an upgrades steel industry to drive high quality development in n china s hebei",
-      "title": "Qian'an upgrades steel industry to drive high-quality development in N China's Hebei",
+      "id": "d6bbcf8e7502e0a6",
+      "event": "economic watch how china s wto accession nurtured the world s factory and built a buffer",
+      "title": "Economic Watch: How China's WTO accession nurtured the world's factory and built a buffer",
       "topic": "china",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "source": "Xinhua",
       "source_tier": "local English media",
       "links": [
         {
           "source": "Xinhua",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XczZVM0lQaDFTZWJVNDVYZ0w5ZTcwanI0RmxTVkoyUmktMndIR2Q4andtdWwtclM5QU9sZVBfVHc5dmxKVFoxZ2FBTms5WDlnSkRjN1cyZGF4c0FCNHRxaHNwamJIV0NkT3UzLUE3anRrYmFwQmZqTnpxVE0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12S20yU0dvYWRoUDE0T3otSHFydkRWcXNYZ0FhS3NNWVZ5SHFEMVZXeHd2cDd1Tk90NVdaX0RDOUZmUWMyQlVROWVMVUozbEZJMjdER19IRUh0TVJRbGVBZnB5cmQwaDlTQlpEUkJ4RkFRb256SWItZ2Z2dXY?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "4a8e09e159505335",
+      "event": "container freight rebounds despite growing oversupply",
+      "title": "Container Freight Rebounds Despite Growing Oversupply",
+      "topic": "shipping",
+      "date": "2026-12-11",
+      "source": "Czapp",
+      "source_tier": "context",
+      "links": [
+        {
+          "source": "Czapp",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTFZRRzdMM2k0SlZPLXZabHJnUmdiNjlBdmdxQzhGUHRocVVtTW1sNm0tSXBzaWkzYndiNFh3WWhRZElZWjZRaDRzUWNPMkk1aFZZOGs2bnhaWW9TVVBLSlRHVFJJMDNIZDNSRGppOS1nSE9qYk53Q3Z2LXlqaUVaNXNsTjhqcWltRzhULWhrUG9QTFEtOGVMRg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "5b7edd0d0368c2ef",
+      "event": "toepfer transport s monthly multipurpose shipping rate update",
+      "title": "Toepfer Transport’s monthly multipurpose shipping rate update",
+      "topic": "shipping",
+      "date": "2026-12-11",
+      "source": "Heavy Lift & Project Forwarding International",
+      "source_tier": "context",
+      "links": [
+        {
+          "source": "Heavy Lift & Project Forwarding International",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb28xSlZEMzM3NklaS0I1c3E5TVkzNTl2cmNoN2N4elRVTE5KLVk4aGxoa1RVc0VCdjRSYWthT2sxNEFwTFhMMjFDWmtKODBGWW11QWNIMkc4dU1Ddkd1MFVHU1RMWHZSb0tjUHVodkh6QXdSeG5xWlVKdkw2YlZobEhmS0VEMzZaelc3eVEtbEM4ZFFLLWdHSkphc083WUVGTWY1NHJxdFdhdkUteWpr?oc=5"
         }
       ]
     },
@@ -49,6 +109,66 @@
       ]
     },
     {
+      "id": "10ca35a8777a8148",
+      "event": "china s annual car exports surpass 10 million for the first time",
+      "title": "China's annual car exports surpass 10 million for the first time",
+      "topic": "china",
+      "date": "2026-12-10",
+      "source": "China Daily",
+      "source_tier": "local English media",
+      "links": [
+        {
+          "source": "China Daily",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5aaWROQ01pck84OUZtNnhLYWp1Smh4d3BXOW0zMV9wR1BpSjVuRVdVU2E4VlVmLWZ0bEtZUzU4QW5SNW1sbmZuZ2wxVFpna1lSbVZwSUNaSGxFNGpkOWR1ZzhYU0RUdnY0QTAtOEIwWUxZQ2tKTV9QeERwSTk3UQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "04103382c8600a7d",
+      "event": "china s consumer and factory gate inflation slow",
+      "title": "China’s Consumer and Factory-Gate Inflation Slow",
+      "topic": "china",
+      "date": "2026-12-10",
+      "source": "Caixin Global",
+      "source_tier": "local English media",
+      "links": [
+        {
+          "source": "Caixin Global",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdTVHSXAtWGgwQ1ZKaHhQWGRnQXcteURGOHlNdG1fN2g5LS0zVHpHRGFUc0ZRUmJ0THFJdEU5cUc1M2xBUlI1bmFUWnowdFduUXlITlc1a25ORm1XQ2N2WWtybXVxeW9hUzVhYktIci1jZ1c0cVE5UTV5M2J1V29YZzBZSXJiNXdfS3p0cHBvc0lqOTJZYjB4aGh1WERUa2dnS2VJdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "6bdf99e6965c7e0a",
+      "event": "china s auto exports top 10 million for first time in jan nov reaching historic milestone",
+      "title": "China’s auto exports top 10 million for first time in Jan-Nov, reaching historic milestone",
+      "topic": "china",
+      "date": "2026-12-10",
+      "source": "Global Times",
+      "source_tier": "local English media",
+      "links": [
+        {
+          "source": "Global Times",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LcUhrSnRlMmhQbC1ZMnR5NFRsb2ZqUG9uSVhHdHE5bDdyLWFydFJEcWcyMFZjNlhrRUJyNHM0WTJMd1I5b3pVZ1M4Q2w5RFJMQVBsNGF1SUk2SEhQNnFXUWdB?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ad7250d3c04b5aa8",
+      "event": "qian an upgrades steel industry to drive high quality development in n china s hebei",
+      "title": "Qian'an upgrades steel industry to drive high-quality development in N China's Hebei",
+      "topic": "china",
+      "date": "2026-12-10",
+      "source": "Xinhua",
+      "source_tier": "local English media",
+      "links": [
+        {
+          "source": "Xinhua",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XczZVM0lQaDFTZWJVNDVYZ0w5ZTcwanI0RmxTVkoyUmktMndIR2Q4andtdWwtclM5QU9sZVBfVHc5dmxKVFoxZ2FBTms5WDlnSkRjN1cyZGF4c0FCNHRxaHNwamJIV0NkT3UzLUE3anRrYmFwQmZqTnpxVE0?oc=5"
+        }
+      ]
+    },
+    {
       "id": "05d13353d7769475",
       "event": "exports at near record highs",
       "title": "Exports at near-record highs",
@@ -60,51 +180,6 @@
         {
           "source": "Taipei Times",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhSU5KQzluODV2dkxPSTFTeF9MS0tldTZUQmVtS0tsOXBpR0gxb2N3NHgxYWtPcGZ0U3g3VjdCckhrX25LbWlyeTQtM2dIak9VWUZBUFRNYnlySkxDNE9TbjV6ajVuM0J4ZF9nZkVzMXUtdHlSeEE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "aeacd2ba869bc3c0",
-      "event": "power transmission gear exports speed up",
-      "title": "Power transmission gear exports speed up",
-      "topic": "china",
-      "date": "2026-12-09",
-      "source": "China Daily",
-      "source_tier": "local English media",
-      "links": [
-        {
-          "source": "China Daily",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwSnBQT08xRjI1V2YxbnV0QXZzMU4wRFJMbE84c0k2RDdUdWlYamNNbUZLQW5KUllDOXdHUTUwakJORlloeWZ0dlNCWXhiV1UtS2cyWDkzRGVPaTJ2d3FNcjJlSkVveVhWNnFZdVlHd2lVbTNUYWZwQTdiSkR6dw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "db39503804355620",
-      "event": "growing shipping capacity putting pressure on european freight rates with further easing expected in 2027",
-      "title": "Growing shipping capacity putting pressure on European freight rates, with further easing expected in 2027",
-      "topic": "shipping",
-      "date": "2026-12-09",
-      "source": "American Journal of Transportation",
-      "source_tier": "context",
-      "links": [
-        {
-          "source": "American Journal of Transportation",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQT0JNaXQ0VUx4YTN3ZTJRMkVidHI3X3hIQUQ1TV9aajBHWi1aNXRoQ0FLTTNVQ2d1UC1Zb0p3Tk5zUHJXdEMzejFMRGpfYmp3S2Z3UUZGZEFHdUxqZU52bGZ3QWhzd0xpYTVJdzdsVlhsMFhfU2o0OHJSTlJlVlR0X182dFlNNkdZWDY3V0pHVGU4TGZUUXNrU0ktc3k1SU55TmhsV2g3SHBJRTdkMDhkSE1hWEF6Q0tJdjlwb01UM0JhSFNoQzhTS2ZONA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "e21a9bb00da7ea08",
-      "event": "growing containership capacity to pressure freight rates in 2027",
-      "title": "Growing Containership Capacity to Pressure Freight Rates in 2027",
-      "topic": "shipping",
-      "date": "2026-12-09",
-      "source": "Marine News Magazine",
-      "source_tier": "context",
-      "links": [
-        {
-          "source": "Marine News Magazine",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYkRmWWhCcy1GV1VnZjlyZUVNRzFGcTI5bFlxLS1VNlBPSWI5TmVENjN3X0FzWlFfTlJuN0daTDREdXphcVNzVEd1YmphNEdJRXg2VnR3VGNMQjViOXE5bEFOMThJVk11MGR1NXB3Y1lIRndUcC1zR0hfQVBFd1BWUy1XZGg?oc=5"
         }
       ]
     },
@@ -124,77 +199,17 @@
       ]
     },
     {
-      "id": "503fa16db9ae180d",
-      "event": "interview with breakthrough and searoutes what really determines the cost of moving a container",
-      "title": "Interview with Breakthrough and Searoutes: What really determines the cost of moving a container?",
+      "id": "e21a9bb00da7ea08",
+      "event": "growing containership capacity to pressure freight rates in 2027",
+      "title": "Growing Containership Capacity to Pressure Freight Rates in 2027",
       "topic": "shipping",
       "date": "2026-12-09",
-      "source": "Container News",
+      "source": "Maritime Logistics News",
       "source_tier": "context",
       "links": [
         {
-          "source": "Container News",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRHFIYlBha3h5bWdYNkxrbGhjN25QQWU5YWx0TVd3ZmdvQjZIOFlROTQtcDZBQklsRWNmaHh0THk2UGZJRWpWUEotcnBKNGZLVmpiRTJYZHEyTUpWRGpkQTNTTWJSeExJdjN0S1Z4U2NrYUdlTW5CQzNHazdCd0dQVHBORnAwT0JqTlA4THQ5ZFh1RDRnUHhkeUR1bFVvOWUxNVBXSlVVZWhzaGVtbWstMVlsU2RKVTYzSjNiWnluRS0?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "952ed65395247d00",
-      "event": "china s auto exports exceed 10m in jan nov highlight nation s rise as global automotive powerhouse",
-      "title": "China’s auto exports exceed 10m in Jan-Nov, highlight nation’s rise as global automotive powerhouse",
-      "topic": "china",
-      "date": "2026-12-09",
-      "source": "Global Times",
-      "source_tier": "local English media",
-      "links": [
-        {
-          "source": "Global Times",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NWmxJU0hCYlZsQmV2cTJiQklTVmo1Nkphbm5tX3R3cTlnZHRXMjlPR2dHdXBMd2Y1NnQ3LWZHaDdPOWVGU3k2OFB2S3UyQUZFVERTLS1MdmJrVGdtS29PUUJ3?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "7e8f172519376fa6",
-      "event": "j 35a showcases china s advanced aircraft manufacturing",
-      "title": "J-35A showcases China's advanced aircraft manufacturing",
-      "topic": "china",
-      "date": "2026-12-09",
-      "source": "CGTN",
-      "source_tier": "local English media",
-      "links": [
-        {
-          "source": "CGTN",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaHFlVTJzY0FnNS1QTVU5ejVlVS1tYVJqOUEzejY5c0JtdzZLcnZfVXBrSmp0eFpQVm83aHcwcDloSE81NHFyY1hIdjE0azAyVmhCRV9xY05CemVZX2JqM0ZLX3VRZzhpMUs1Y28wdWdmdWp5ZE5UVjRNNXpmaWdHaEItWU5iN1RGLVBKSmdKMTF0ejZJS1EteTh3Q1JWMnN2dllteUFwMU83Tmk4VXVlN09R?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "c7231f64bb472fd6",
-      "event": "polish dairy hoping to increase exports to china",
-      "title": "Polish dairy hoping to increase exports to China",
-      "topic": "china",
-      "date": "2026-12-09",
-      "source": "CGTN",
-      "source_tier": "local English media",
-      "links": [
-        {
-          "source": "CGTN",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcmZ3WEk2LXdxeUdsQk9qejcxVHJfMTlHRzZnZmJuZlRDNzVCN0FGUVZkdkxfYjBFSlk5VTE5a3FUakMwdThMbkpmZlNVWUpvc3RobkhDOFNadzNmSjlZVXhEYW5CRDFfV2ZaUUFVclNmcFV2bzVwNFlKVFFWZDdRaWhJRGg3LW1JNFFFRDlwV3pEdU5YRTIzS1RLTExuX0hkYXYta2ZXLUFMXzQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "38a9884e57acee9b",
-      "event": "imports outpace exports china s domestic demand on the rise",
-      "title": "Imports outpace exports: China's domestic demand on the rise",
-      "topic": "china",
-      "date": "2026-12-09",
-      "source": "CGTN",
-      "source_tier": "local English media",
-      "links": [
-        {
-          "source": "CGTN",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbUlRaVZOZVJfdi12ZWc5dkd6SThFQ3BlbkZqbGRjdGRIcWQzUzZEcUpCeWE1akRjQXJ3MWU5TU5BeWRxMFk4Nk1fRWk0MlhuTFZvdnYzNEJiYUNtemVBdzFXTk9ORi1pVU1wSDJOTHZPRm5Wa0QzT3gxZ016WjhXcVo4R0F6LURLdnN5ckNmVXNsQmNQcU45RDlaSkFmRVdyV0tDc284T2dYb0NCbkdwMHBQaW9oLWxqWkNDM2xLeFllUQ?oc=5"
+          "source": "Maritime Logistics News",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU2lIR2JMdkxvODMyaWxNNnVIQXRHdDduMVB2VFFnb2FFa0pVNUVPTGlnMDYwelNQazRLd2NqRmYxZmpwUEVQYXZTN3BsQ3ZPSXljLUFCRmM4TUdieHQ5UngwbnJXR1ZtWi1xb2gwbXdwbDE2VHQyV3MtMTVIbTktRWRIaGtQY3FQQVd5Rjg2ZDQyTGNTWVhzRzVEc3rSAaIBQVVfeXFMTS1fdlNCQ0xMN1JTUmRQcGVUa0plRW9RSU9jYnN1Sk5saFBETEdCYjBMXzVpa0lmT2ZaTkUtTEYxcUppZVlqVmkxRkdBN1V3WHUxcnNodGY3S0RmU0JFcTdFeVJuaE12b213WVQ4blp1cE9LU2xybGFXTG9MUDFQdWhYM28tSVFEUGVDTGNoM0VHUUFOdF8yUWRMcnkyV2RTLXNn?oc=5"
         }
       ]
     },
@@ -225,21 +240,6 @@
         {
           "source": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRVc4Ymdwa0RPZkNPQTh6X1pGbkZtdk5FaGhSUTVMM1g3MWVwV3dqbUJva3pITVMyX3kwSU5aUVIxSTlvby1rcHZSYUxhdzA0SHNQdnhYeWVOY3MxLXNYQXFzTEVKNkJxTVNUY1cxajRDUk4yY1RpbUdlS2V2ZzdnRkR2eWVWcHYwdlNmczFtN1BXRTVwRHlDcDJCZ09McmVrNjd1cnJ1dFBkQkU?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "12e586d5a0e71c21",
-      "event": "nan ya plastics applies polymer technology to medical products",
-      "title": "Nan Ya Plastics applies polymer technology to medical products",
-      "topic": "taiwan",
-      "date": "2026-12-03",
-      "source": "Taiwan News",
-      "source_tier": "local English media",
-      "links": [
-        {
-          "source": "Taiwan News",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDWXlBZzY0eS1jcllyLU9xRzVZVDlsNjlyUDZINjRvVGNiWW13eVBGanhta054U3VmRmZBZ3kwS1g1M0FfNVBVSEZyT3pNNjVuWnFHUFJFQXQ?oc=5"
         }
       ]
     },

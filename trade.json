@@ -1,10 +1,10 @@
 {
   "schema": 2,
   "edition": "2026-Q4",
-  "generated": "2026-12-10T15:11:59Z",
+  "generated": "2026-12-11T16:13:46Z",
   "shard_state": {
-    "cursor": 31,
-    "completed_pct": 37,
+    "cursor": 32,
+    "completed_pct": 38,
     "quarter": "2026-Q4"
   },
   "sources": {
@@ -2421,22 +2421,85 @@
       "src": "comtrade",
       "cells": {
         "820110": {
-          "stale": true
+          "basis": "piece",
+          "uv_change_pct": null,
+          "vol_change_pct": null,
+          "share_tw": null,
+          "share_tw_prev": null,
+          "share_cn": 17,
+          "share_cn_prev": 18,
+          "stale": true,
+          "band": null
         },
         "820130": {
-          "stale": true
+          "basis": "piece",
+          "uv_change_pct": null,
+          "vol_change_pct": null,
+          "share_tw": null,
+          "share_tw_prev": null,
+          "share_cn": 21,
+          "share_cn_prev": 16,
+          "stale": true,
+          "band": {
+            "market": "lower",
+            "tw": null,
+            "moved": null,
+            "to_next_pct": 45
+          }
         },
         "820150": {
-          "stale": true
+          "basis": "piece",
+          "uv_change_pct": null,
+          "vol_change_pct": null,
+          "share_tw": null,
+          "share_tw_prev": null,
+          "share_cn": 30,
+          "share_cn_prev": 34,
+          "stale": true,
+          "band": {
+            "market": "mid",
+            "tw": null,
+            "moved": null,
+            "to_next_pct": 31
+          }
         },
         "820160": {
-          "stale": true
+          "basis": "piece",
+          "uv_change_pct": null,
+          "vol_change_pct": null,
+          "share_tw": null,
+          "share_tw_prev": null,
+          "share_cn": 35,
+          "share_cn_prev": 47,
+          "stale": true,
+          "band": null
         },
         "820210": {
-          "stale": true
+          "basis": "piece",
+          "uv_change_pct": null,
+          "vol_change_pct": null,
+          "share_tw": null,
+          "share_tw_prev": null,
+          "share_cn": 44,
+          "share_cn_prev": 49,
+          "stale": true,
+          "band": null
         },
         "821300": {
-          "stale": true
+          "basis": "piece",
+          "uv_change_pct": null,
+          "vol_change_pct": null,
+          "share_tw": null,
+          "share_tw_prev": null,
+          "share_cn": 68,
+          "share_cn_prev": 60,
+          "stale": true,
+          "band": {
+            "market": "upper",
+            "tw": null,
+            "moved": null,
+            "to_next_pct": 70
+          }
         }
       }
     },
